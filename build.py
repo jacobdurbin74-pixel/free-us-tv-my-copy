@@ -36,6 +36,7 @@ FAVORITES_FILE = "favorites.txt"
 NUMBERS_FILE = "channel_numbers.json"
 FAVORITES_GROUP = "★ Favorites"
 EXTRA_US_URL = "https://sxcce.dpdns.org/playlist.m3u"
+EXTRA_US_EPG_URL = "https://iptv-epg.org/files/epg-us.xml.gz"
 EXTRA_US_GROUP = "Live US (Extra)"
 EXTRA_US_PREFIX = re.compile(r"^\s*USA?\s*\|\s*", re.I)
 BLOCK = 400        # each group gets its own range of 400 numbers (e.g. 100-499)
@@ -207,6 +208,13 @@ def norm(n):
     n = re.sub(r"\b(by|from|presented by|hosted by)\b.*", "", n)
     n = re.sub(r"\(.*?\)|\[.*?\]", "", n)
     n = re.sub(r"\b(hd|tv|channel|the|network|east|west|us|usa)\b", "", n)
+    return re.sub(r"[^a-z0-9]", "", n)
+
+
+def norm_epg(n):
+    n = n.lower()
+    n = re.sub(r"\(\s*(?:east|west|hd|fhd|sd|4k|uhd)\s*\)|\[\s*(?:east|west|hd|fhd|sd|4k|uhd)\s*\]", " ", n)
+    n = re.sub(r"\b(?:fhd|uhd|hd|sd|4k|east|west)\b", " ", n)
     return re.sub(r"[^a-z0-9]", "", n)
 
 
@@ -421,8 +429,29 @@ def main():
         favorites.append((line, rest))
 
     extra_us = []
+    extra_channels = {}
+    extra_progs = collections.defaultdict(list)
+    matched_ids = set()
     seen_urls = {u.strip() for _, rest in keep for u in rest if u.strip() and not u.startswith("#")}
     try:
+        epg_root = ET.parse(io.BytesIO(gzip.decompress(fetch(EXTRA_US_EPG_URL)))).getroot()
+        epg_by_name = {}
+        epg_chan_el = {}
+        for ch in epg_root.iter("channel"):
+            cid = ch.get("id")
+            if not cid:
+                continue
+            epg_chan_el.setdefault(cid, ch)
+            for dn in ch.findall("display-name"):
+                key = norm_epg(dn.text or "")
+                if key:
+                    epg_by_name.setdefault(key, cid)
+        epg_progs = collections.defaultdict(list)
+        for p in epg_root.iter("programme"):
+            cid = p.get("channel")
+            if cid:
+                epg_progs[cid].append(p)
+
         extra_items = parse_m3u(fetch(EXTRA_US_URL).decode("utf-8", "ignore"))
         for line, rest in extra_items:
             n = name(line)
@@ -432,17 +461,28 @@ def main():
             if not stream_url or stream_url in seen_urls:
                 stats["extra us skipped"] += 1
                 continue
-            seen_urls.add(stream_url)
             clean_name = EXTRA_US_PREFIX.sub("", n).strip()
+            matched_id = epg_by_name.get(norm_epg(clean_name))
+            if not matched_id:
+                stats["extra us dropped (no guide)"] += 1
+                continue
+            seen_urls.add(stream_url)
+            matched_ids.add(matched_id)
             logo = attr(line, "tvg-logo")
-            new_line = f'#EXTINF:-1 group-title="{EXTRA_US_GROUP}"'
+            new_line = f'#EXTINF:-1 tvg-id="{matched_id}" group-title="{EXTRA_US_GROUP}"'
             if logo:
                 new_line += f' tvg-logo="{logo}"'
             new_line += f",{clean_name}"
             extra_us.append((new_line, rest))
-            stats["extra us kept"] += 1
+            stats["extra us matched"] += 1
+
+        for cid in matched_ids:
+            if cid in epg_chan_el:
+                extra_channels[cid] = epg_chan_el[cid]
+            if cid in epg_progs:
+                extra_progs[cid] = epg_progs[cid]
     except Exception as e:
-        print(f"Warning: failed to fetch extra US playlist ({EXTRA_US_URL}): {e}")
+        print(f"Warning: failed to fetch extra US playlist/EPG: {e}")
 
     with open("playlist.m3u", "w", encoding="utf-8") as f:
         f.write(f'#EXTM3U url-tvg="{EPG_URL}"\n')
@@ -479,6 +519,16 @@ def main():
         if carried:
             stats["channels filled from yesterday"] += 1
         lists[cid], firsts[cid] = carried + new, first
+
+    # Merge only matched extra US guide entries into epg.xml.gz
+    for cid in sorted(matched_ids):
+        if cid in lists:
+            continue
+        ch = extra_channels.get(cid)
+        if ch is not None:
+            channels.append(ch)
+        lists[cid] = [p for p in extra_progs.get(cid, [])
+                      if p.get("start") and p.get("stop") and when(p.get("stop")) > cutoff]
 
     # Plex channels that still have nothing on right now: ask Plex's own guide
     def on_now(ps):
