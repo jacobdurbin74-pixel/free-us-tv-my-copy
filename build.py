@@ -49,6 +49,38 @@ SPANISH = re.compile(
     re.I)
 SPANISH_LETTERS = re.compile(r"[ñáíóú¿¡ç]", re.I)  # é is left out on purpose (Pokémon, Café)
 
+NON_US_PREFIX = re.compile(
+    r"^(?:\[(?:UK|GB|CA|CAN|AU|AUS|NZ|IE|DE|FR|IT|ES|PT|NL|BE|CH|AT|SE|NO|DK|FI|"
+    r"PL|CZ|HU|RO|GR|TR|RU|UA|IN|MX|BR|AR|CO|CL|PE|VE|JP|KR|CN|TW|HK|SG|PH|ID|"
+    r"TH|VN|MY|ZA|NG|KE|EG|AE|SA|IL|INT|INTL|EU|LATAM)\]\s*|"
+    r"(?:UK|GB|CA|CAN|AU|AUS|NZ|IE|DE|FR|IT|ES|PT|NL|BE|CH|AT|SE|NO|DK|FI|"
+    r"PL|CZ|HU|RO|GR|TR|RU|UA|IN|MX|BR|AR|CO|CL|PE|VE|JP|KR|CN|TW|HK|SG|PH|ID|"
+    r"TH|VN|MY|ZA|NG|KE|EG|AE|SA|IL|INT|INTL|EU|LATAM)\s*[:|\-–—/]\s*)"
+)
+NON_US_GROUP = re.compile(
+    r"\b(uk|united kingdom|british|canada|canadian|australia|australian|"
+    r"new zealand|ireland|irish|europe|european|germany|german|france|french|"
+    r"italy|italian|brazil|brazilian|mexico|mexican|latin america|latam|"
+    r"india|indian|asia|asian|japan|japanese|korea|korean|china|chinese|"
+    r"africa|african|middle east|arab|arabic|international|world)\b",
+    re.I)
+
+IDLE_EVENT_SLOT = re.compile(
+    r"\b(live\s+events?|special\s+events?|event\s*\d+|events?\s*\d+|"
+    r"pop[\s-]?up(?:\s+channel|\s+\d+)?|ppv|pay[\s-]?per[\s-]?view|"
+    r"standby|off[\s-]?air|placeholder|coming\s+soon|no\s+programming|"
+    r"test\s+channel|backup\s+feed|overflow(?:\s+feed|\s+\d+)?|"
+    r"feed\s*\d+|extra\s*\d+|alternate\s*\d+|bonus\s*\d+)\b",
+    re.I)
+PLACEHOLDER_TITLES = re.compile(
+    r"^(?:|tba|tbd|to be announced|to be determined|"
+    r"no (?:program(?:me|ming)?|info(?:rmation)?|listing(?:s)?|data|broadcast|show|event|live event)(?:s)?(?: available| scheduled)?|"
+    r"off[\s-]?air|sign(?:ed)?[\s-]?off|placeholder|coming soon|"
+    r"check back(?: later| soon)?|stay tuned|nothing (?:scheduled|on)|"
+    r"intermission|standby|programming resumes.*|slate|test|untitled|"
+    r"live event(?:\s+coverage)?|event coverage|no live (?:event|coverage|stream).*)$",
+    re.I)
+
 # Rename other services' groups to Pluto's names so each category appears once
 GROUP_MAP = {
     # Samsung
@@ -187,6 +219,24 @@ def is_spanish(n, group):
     return group in SPANISH_GROUPS or bool(SPANISH.search(n) or SPANISH_LETTERS.search(n))
 
 
+def is_non_us(n, group):
+    return bool(NON_US_PREFIX.search(n) or NON_US_GROUP.search(group))
+
+
+def is_idle_event_placeholder(n, ps, now):
+    if not IDLE_EVENT_SLOT.search(n):
+        return False
+    for p in ps:
+        start, stop = p.get("start"), p.get("stop")
+        if not start or not stop:
+            continue
+        if when(start) <= now < when(stop):
+            title = (p.findtext("title") or "").strip()
+            if not PLACEHOLDER_TITLES.match(title):
+                return False
+    return True
+
+
 def guess_group(n):
     for group, pattern in GUESS:
         if re.search(r"\b(?:" + pattern + ")", n, re.I):  # match at the start of a word
@@ -293,6 +343,9 @@ def main():
             if is_spanish(n, g):
                 stats[f"{source} spanish removed"] += 1
                 continue
+            if is_non_us(n, g):
+                stats[f"{source} non-us removed"] += 1
+                continue
             if norm(n) in seen:
                 stats[f"{source} duplicates removed"] += 1
                 continue
@@ -334,6 +387,17 @@ def main():
             keep[i] = (line, rest)
             stats["relinked to guide by name"] += 1
 
+    now = dt.datetime.now(dt.timezone.utc)
+    fav_keys = {norm(fav) for _, fav in load_favorites()}
+    kept = []
+    for line, rest in keep:
+        n, cid = name(line), attr(line, "tvg-id")
+        if norm(n) not in fav_keys and is_idle_event_placeholder(n, progs.get(cid, []), now):
+            stats["idle event slots removed"] += 1
+            continue
+        kept.append((line, rest))
+    keep = kept
+
     numbers = load_numbers()
     keep = assign_numbers(keep, numbers)
     with open(NUMBERS_FILE, "w", encoding="utf-8") as f:
@@ -368,7 +432,6 @@ def main():
         except (OSError, ET.ParseError):
             pass
 
-    now = dt.datetime.now(dt.timezone.utc)
     cutoff = now - dt.timedelta(hours=6)  # drop shows that ended more than 6 hours ago
     lists, firsts, channels = {}, {}, []
     for line, _ in keep:
