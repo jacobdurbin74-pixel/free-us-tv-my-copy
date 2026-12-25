@@ -36,7 +36,7 @@ FAVORITES_FILE = "favorites.txt"
 NUMBERS_FILE = "channel_numbers.json"
 FAVORITES_GROUP = "★ Favorites"
 EXTRA_US_URL = "https://sxcce.dpdns.org/playlist.m3u"
-EXTRA_US_EPG_URL = "https://iptv-epg.org/files/epg-us.xml.gz"
+EXTRA_US_EPG_URL = "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz"
 EXTRA_US_GROUP = "Live US (Extra)"
 EXTRA_US_PREFIX = re.compile(r"^\s*USA?\s*\|\s*", re.I)
 BLOCK = 400        # each group gets its own range of 400 numbers (e.g. 100-499)
@@ -434,7 +434,14 @@ def main():
     matched_ids = set()
     seen_urls = {u.strip() for _, rest in keep for u in rest if u.strip() and not u.startswith("#")}
     try:
-        epg_root = ET.parse(io.BytesIO(gzip.decompress(fetch(EXTRA_US_EPG_URL)))).getroot()
+        epg_root = None
+        for attempt in range(3):
+            try:
+                epg_root = ET.parse(io.BytesIO(gzip.decompress(fetch(EXTRA_US_EPG_URL)))).getroot()
+                break
+            except Exception:
+                if attempt == 2:
+                    raise
         epg_by_name = {}
         epg_chan_el = {}
         for ch in epg_root.iter("channel"):
