@@ -2507,587 +2507,587 @@ https://jmp2.uk/plu-5e825550e758c700077b0aef.m3u8
 https://jmp2.uk/plu-664e640a0120f40008be4582.m3u8
 #EXTINF:-1 channel-id="5e8df4bc16e34700077e77d3" tvg-id="5e8df4bc16e34700077e77d3" tvg-chno="8912" tvg-name="Western TV" tvg-logo="https://images.pluto.tv/channels/5e8df4bc16e34700077e77d3/colorLogoPNG.png" group-title="Westerns",Western TV
 https://jmp2.uk/plu-5e8df4bc16e34700077e77d3.m3u8
-#EXTINF:-1 tvg-id="Bravo.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/JmTIRLF.png",BRAVO (EAST)
+#EXTINF:-1 tvg-id="Bravo.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/JmTIRLF.png",BRAVO (EAST)
 https://sxcce.dpdns.org/live/31938.m3u8
-#EXTINF:-1 tvg-id="Bravo.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/JmTIRLF.png",BRAVO (WEST)
+#EXTINF:-1 tvg-id="Bravo.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/JmTIRLF.png",BRAVO (WEST)
 https://sxcce.dpdns.org/live/5287.m3u8
-#EXTINF:-1 tvg-id="TV.ONE.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/tthm8Q5.png",TV ONE HD
+#EXTINF:-1 tvg-id="TV.ONE.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/tthm8Q5.png",TV ONE HD
 https://sxcce.dpdns.org/live/31940.m3u8
-#EXTINF:-1 tvg-id="Comedy.TV.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/KLfXnba.png",COMEDY TV FHD
+#EXTINF:-1 tvg-id="Comedy.TV.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/KLfXnba.png",COMEDY TV FHD
 https://sxcce.dpdns.org/live/31941.m3u8
-#EXTINF:-1 tvg-id="Logo.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/6fd7250e1c6468b6.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F2f%2FLogo_TV_2015.svg%2F500px-Logo_TV_2015.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Flog.png",LOGO (EAST)
+#EXTINF:-1 tvg-id="Logo.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/6fd7250e1c6468b6.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F2f%2FLogo_TV_2015.svg%2F500px-Logo_TV_2015.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Flog.png",LOGO (EAST)
 https://sxcce.dpdns.org/live/31935.m3u8
-#EXTINF:-1 tvg-id="Logo.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/6fd7250e1c6468b6.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F2f%2FLogo_TV_2015.svg%2F500px-Logo_TV_2015.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Flog.png",LOGO [WEST]
+#EXTINF:-1 tvg-id="Logo.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/6fd7250e1c6468b6.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F2f%2FLogo_TV_2015.svg%2F500px-Logo_TV_2015.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Flog.png",LOGO [WEST]
 https://sxcce.dpdns.org/live/935276.m3u8
-#EXTINF:-1 tvg-id="AXS.TV.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/1a7966fb3379490f.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fc2%2FAXS_TV_logo.svg%2F960px-AXS_TV_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Faxss.png",AXS TV
+#EXTINF:-1 tvg-id="AXS.TV.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/1a7966fb3379490f.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fc2%2FAXS_TV_logo.svg%2F960px-AXS_TV_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Faxss.png",AXS TV
 https://sxcce.dpdns.org/live/2205.m3u8
-#EXTINF:-1 tvg-id="Justice.Central.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/peuHszg.png",JUSTICE CENTRAL HD
+#EXTINF:-1 tvg-id="Justice.Central.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/peuHszg.png",JUSTICE CENTRAL HD
 https://sxcce.dpdns.org/live/31939.m3u8
-#EXTINF:-1 tvg-id="Local.Now.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/9cb4ccfd235ba7f8.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd8%2FLocalNow_logo_2020.png%2F500px-LocalNow_logo_2020.png&f=https%3A%2F%2Flo1.in%2Fus%2Fall.png",LOCAL NOW HD
+#EXTINF:-1 tvg-id="Local.Now.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/9cb4ccfd235ba7f8.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd8%2FLocalNow_logo_2020.png%2F500px-LocalNow_logo_2020.png&f=https%3A%2F%2Flo1.in%2Fus%2Fall.png",LOCAL NOW HD
 https://sxcce.dpdns.org/live/31936.m3u8
-#EXTINF:-1 tvg-id="Blaze.TV.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/xaLmmRV.png",BLAZE TV HD
+#EXTINF:-1 tvg-id="Blaze.TV.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/xaLmmRV.png",BLAZE TV HD
 https://sxcce.dpdns.org/live/5293.m3u8
-#EXTINF:-1 tvg-id="WAPA.America.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/lat/wapa.png",WAPA AMERICA
+#EXTINF:-1 tvg-id="WAPA.America.us2" group-title="Cable TV" tvg-logo="https://lo1.in/lat/wapa.png",WAPA AMERICA
 https://sxcce.dpdns.org/live/935291.m3u8
-#EXTINF:-1 tvg-id="NFL.Network.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/2818190a92879b31.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fthumb%2F8%2F8f%2FNFL_Network_logo.svg%2F960px-NFL_Network_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fnglnn.png",NFL NETWORK
+#EXTINF:-1 tvg-id="NFL.Network.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/2818190a92879b31.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fthumb%2F8%2F8f%2FNFL_Network_logo.svg%2F960px-NFL_Network_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fnglnn.png",NFL NETWORK
 https://sxcce.dpdns.org/live/32110.m3u8
-#EXTINF:-1 tvg-id="NFL.RedZone.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/5lPqQj5.png",NFL REDZONE  HD
+#EXTINF:-1 tvg-id="NFL.RedZone.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/5lPqQj5.png",NFL REDZONE  HD
 https://sxcce.dpdns.org/live/32121.m3u8
-#EXTINF:-1 tvg-id="MOTORTREND.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/f5742dd818e8eada.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F39%2FMotor_Trend_logo.svg%2F960px-Motor_Trend_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fmtr.png",MOTOR TREND FHD
+#EXTINF:-1 tvg-id="MOTORTREND.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/f5742dd818e8eada.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F39%2FMotor_Trend_logo.svg%2F960px-Motor_Trend_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fmtr.png",MOTOR TREND FHD
 https://sxcce.dpdns.org/live/32157.m3u8
-#EXTINF:-1 tvg-id="NBA.TV.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/4e1aa6e1538fbe84.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fthumb%2Fd%2Fd2%2FNBA_TV.svg%2F960px-NBA_TV.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fnbat.png",NBA TV FHD
+#EXTINF:-1 tvg-id="NBA.TV.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/4e1aa6e1538fbe84.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fthumb%2Fd%2Fd2%2FNBA_TV.svg%2F960px-NBA_TV.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fnbat.png",NBA TV FHD
 https://sxcce.dpdns.org/live/32106.m3u8
-#EXTINF:-1 tvg-id="Golf.Channel.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/0c21381b9290a5c5.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ffb%2FGolf_Channel_logo_2025.svg%2F960px-Golf_Channel_logo_2025.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fglc.png",GOLF CHANNEL HD
+#EXTINF:-1 tvg-id="Golf.Channel.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/0c21381b9290a5c5.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ffb%2FGolf_Channel_logo_2025.svg%2F960px-Golf_Channel_logo_2025.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fglc.png",GOLF CHANNEL HD
 https://sxcce.dpdns.org/live/32108.m3u8
-#EXTINF:-1 tvg-id="Yes.Network.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/d1e59a6f06ecf698.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fbe%2FYES_Network_logo.svg%2F960px-YES_Network_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Ffsnt.png",YES NETWORK HD
+#EXTINF:-1 tvg-id="Yes.Network.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/d1e59a6f06ecf698.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fbe%2FYES_Network_logo.svg%2F960px-YES_Network_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Ffsnt.png",YES NETWORK HD
 https://sxcce.dpdns.org/live/32116.m3u8
-#EXTINF:-1 tvg-id="SportsGrid.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/ulGKX30.png",SPORTS GRID HD
+#EXTINF:-1 tvg-id="SportsGrid.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/ulGKX30.png",SPORTS GRID HD
 https://sxcce.dpdns.org/live/134025.m3u8
-#EXTINF:-1 tvg-id="Fight.Network.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/vlKPZHR.png",FIGHT NETWORK  HD
+#EXTINF:-1 tvg-id="Fight.Network.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/vlKPZHR.png",FIGHT NETWORK  HD
 https://sxcce.dpdns.org/live/32127.m3u8
-#EXTINF:-1 tvg-id="Tennis.Channel.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/tsljAnY.png",TENNIS CHANNEL HD
+#EXTINF:-1 tvg-id="Tennis.Channel.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/tsljAnY.png",TENNIS CHANNEL HD
 https://sxcce.dpdns.org/live/32128.m3u8
-#EXTINF:-1 tvg-id="MSG2.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/ErJUkYD.png",MSG2 HD
+#EXTINF:-1 tvg-id="MSG2.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/ErJUkYD.png",MSG2 HD
 https://sxcce.dpdns.org/live/32123.m3u8
-#EXTINF:-1 tvg-id="MSG.Plus.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/7suDpSK.png",MSG PLUS HD
+#EXTINF:-1 tvg-id="MSG.Plus.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/7suDpSK.png",MSG PLUS HD
 https://sxcce.dpdns.org/live/32134.m3u8
-#EXTINF:-1 tvg-id="ACC.Network.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/5dad70b2df06322f.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ffd%2FACC_Network_ESPN_logo.svg%2F960px-ACC_Network_ESPN_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Faccn0.png",ACC NETWORK HD
+#EXTINF:-1 tvg-id="ACC.Network.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/5dad70b2df06322f.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ffd%2FACC_Network_ESPN_logo.svg%2F960px-ACC_Network_ESPN_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Faccn0.png",ACC NETWORK HD
 https://sxcce.dpdns.org/live/32136.m3u8
-#EXTINF:-1 tvg-id="Sportsman.Channel.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/CXauv8M.png",SPORTSMAN CHANNEL FHD
+#EXTINF:-1 tvg-id="Sportsman.Channel.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/CXauv8M.png",SPORTSMAN CHANNEL FHD
 https://sxcce.dpdns.org/live/32102.m3u8
-#EXTINF:-1 tvg-id="Altitude.Sports.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/TzWflKZ.png",ALTITUDE SPORTS HD
+#EXTINF:-1 tvg-id="Altitude.Sports.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/TzWflKZ.png",ALTITUDE SPORTS HD
 https://sxcce.dpdns.org/live/5272.m3u8
-#EXTINF:-1 tvg-id="Next.Level.Sports.HD.us2" group-title="Live US (Extra)" tvg-logo="https://www.sportsvideo.org/wp-content/uploads/2025/08/NLSE_c.png",NEXT LEVEL SPORTS HD
+#EXTINF:-1 tvg-id="Next.Level.Sports.HD.us2" group-title="Cable TV" tvg-logo="https://www.sportsvideo.org/wp-content/uploads/2025/08/NLSE_c.png",NEXT LEVEL SPORTS HD
 https://sxcce.dpdns.org/live/2109.m3u8
-#EXTINF:-1 tvg-id="Big.Ten.Network.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/3e9f40143253ab1b.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fthumb%2F3%2F39%2FBig_Ten_Network_Logo.svg%2F960px-Big_Ten_Network_Logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fgigtn.png",BIG TEN NETWORK HD
+#EXTINF:-1 tvg-id="Big.Ten.Network.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/3e9f40143253ab1b.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fthumb%2F3%2F39%2FBig_Ten_Network_Logo.svg%2F960px-Big_Ten_Network_Logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fgigtn.png",BIG TEN NETWORK HD
 https://sxcce.dpdns.org/live/32146.m3u8
-#EXTINF:-1 tvg-id="Big.Ten.Network.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/3e9f40143253ab1b.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fthumb%2F3%2F39%2FBig_Ten_Network_Logo.svg%2F960px-Big_Ten_Network_Logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fgigtn.png",BIG TEN NETWORK 4K
+#EXTINF:-1 tvg-id="Big.Ten.Network.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/3e9f40143253ab1b.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fthumb%2F3%2F39%2FBig_Ten_Network_Logo.svg%2F960px-Big_Ten_Network_Logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fgigtn.png",BIG TEN NETWORK 4K
 https://sxcce.dpdns.org/live/1486334.m3u8
-#EXTINF:-1 tvg-id="Bowling.TV.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/flg.png",BOWLING TV FHD
+#EXTINF:-1 tvg-id="Bowling.TV.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/flg.png",BOWLING TV FHD
 https://sxcce.dpdns.org/live/1535676.m3u8
-#EXTINF:-1 tvg-id="CBS.Sports.Network.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/A8CnA8g.png",CBS SPORTS NETWORK HD
+#EXTINF:-1 tvg-id="CBS.Sports.Network.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/A8CnA8g.png",CBS SPORTS NETWORK HD
 https://sxcce.dpdns.org/live/32109.m3u8
-#EXTINF:-1 tvg-id="CBS.Sports.Golazo.Network.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/eMjutHS.png",CBS SPORTS GOLAZO NETWORK HD
+#EXTINF:-1 tvg-id="CBS.Sports.Golazo.Network.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/eMjutHS.png",CBS SPORTS GOLAZO NETWORK HD
 https://sxcce.dpdns.org/live/3959.m3u8
-#EXTINF:-1 tvg-id="CBS.Sports.HQ.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/q8BENJg.png",CBS SPORTS HQ HD
+#EXTINF:-1 tvg-id="CBS.Sports.HQ.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/q8BENJg.png",CBS SPORTS HQ HD
 https://sxcce.dpdns.org/live/33100.m3u8
-#EXTINF:-1 tvg-id="Marquee.Sports.Network.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/abe2cd1155b78bd0.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F56%2FMarquee_Sports_Network_Logo.svg%2F960px-Marquee_Sports_Network_Logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fmarqs.png",MARQUEE SPORTS NETWORK HD
+#EXTINF:-1 tvg-id="Marquee.Sports.Network.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/abe2cd1155b78bd0.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F56%2FMarquee_Sports_Network_Logo.svg%2F960px-Marquee_Sports_Network_Logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fmarqs.png",MARQUEE SPORTS NETWORK HD
 https://sxcce.dpdns.org/live/32166.m3u8
-#EXTINF:-1 tvg-id="Space.City.Home.Network.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/flg.png",SPACE CITY HOME NETWORK HD
+#EXTINF:-1 tvg-id="Space.City.Home.Network.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/flg.png",SPACE CITY HOME NETWORK HD
 https://sxcce.dpdns.org/live/3934.m3u8
-#EXTINF:-1 tvg-id="MLB.Network.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/sA5V39D.png",MLB NETWORK HD
+#EXTINF:-1 tvg-id="MLB.Network.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/sA5V39D.png",MLB NETWORK HD
 https://sxcce.dpdns.org/live/32105.m3u8
-#EXTINF:-1 tvg-id="NHL.Network.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/UNZ8bef.png",NHL NETWORK HD
+#EXTINF:-1 tvg-id="NHL.Network.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/UNZ8bef.png",NHL NETWORK HD
 https://sxcce.dpdns.org/live/32165.m3u8
-#EXTINF:-1 tvg-id="RFD.TV.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/FcT3beY.png",RFD-TV
+#EXTINF:-1 tvg-id="RFD.TV.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/FcT3beY.png",RFD-TV
 https://sxcce.dpdns.org/live/32103.m3u8
-#EXTINF:-1 tvg-id="SEC.Network.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/ff31b5ca6580a342.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb9%2FSEC_Network_logo.svg%2F960px-SEC_Network_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fsecn.png",SEC NETWORK HD
+#EXTINF:-1 tvg-id="SEC.Network.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/ff31b5ca6580a342.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb9%2FSEC_Network_logo.svg%2F960px-SEC_Network_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fsecn.png",SEC NETWORK HD
 https://sxcce.dpdns.org/live/32137.m3u8
-#EXTINF:-1 tvg-id="Billiard.TV.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/BZijfKh.png",Billiard TV HD
+#EXTINF:-1 tvg-id="Billiard.TV.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/BZijfKh.png",Billiard TV HD
 https://sxcce.dpdns.org/live/1167.m3u8
-#EXTINF:-1 tvg-id="ACC.Digital.Network.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/V6Kaqha.png",ACC DIGITAL NETWORK FHD
+#EXTINF:-1 tvg-id="ACC.Digital.Network.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/V6Kaqha.png",ACC DIGITAL NETWORK FHD
 https://sxcce.dpdns.org/live/18825.m3u8
-#EXTINF:-1 tvg-id="beIN.Sports.En.Español.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/J5aurrb.png",BEIN SPORTS EN ESPAÃOL HD
+#EXTINF:-1 tvg-id="beIN.Sports.En.Español.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/J5aurrb.png",BEIN SPORTS EN ESPAÃOL HD
 https://sxcce.dpdns.org/live/32163.m3u8
-#EXTINF:-1 tvg-id="Fox.Business.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/a989f6715c8e4543.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F8a%2FFox_Business.svg%2F960px-Fox_Business.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Ffxb.png",FOX BUSINESS HD
+#EXTINF:-1 tvg-id="Fox.Business.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/a989f6715c8e4543.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F8a%2FFox_Business.svg%2F960px-Fox_Business.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Ffxb.png",FOX BUSINESS HD
 https://sxcce.dpdns.org/live/32220.m3u8
-#EXTINF:-1 tvg-id="CNN.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/6149e35ac947329f.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb1%2FCNN.svg%2F960px-CNN.svg.png&f=https%3A%2F%2Flo1.in%2Fca%2Fcnnn.png",CNN FHD
+#EXTINF:-1 tvg-id="CNN.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/6149e35ac947329f.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb1%2FCNN.svg%2F960px-CNN.svg.png&f=https%3A%2F%2Flo1.in%2Fca%2Fcnnn.png",CNN FHD
 https://sxcce.dpdns.org/live/5891.m3u8
-#EXTINF:-1 tvg-id="CNN.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/6149e35ac947329f.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb1%2FCNN.svg%2F960px-CNN.svg.png&f=https%3A%2F%2Flo1.in%2Fca%2Fcnnn.png",CNN SD
+#EXTINF:-1 tvg-id="CNN.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/6149e35ac947329f.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb1%2FCNN.svg%2F960px-CNN.svg.png&f=https%3A%2F%2Flo1.in%2Fca%2Fcnnn.png",CNN SD
 https://sxcce.dpdns.org/live/1237425.m3u8
-#EXTINF:-1 tvg-id="CNN.International.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/079059ef7e1a1747.png?u=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb8%2FCNN-International-Logo.svg%2F960px-CNN-International-Logo.svg.png&f=https%3A%2F%2Flo1.in%2Fca%2Fcnnn.png",CNN INTERNATIONAL FHD
+#EXTINF:-1 tvg-id="CNN.International.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/079059ef7e1a1747.png?u=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb8%2FCNN-International-Logo.svg%2F960px-CNN-International-Logo.svg.png&f=https%3A%2F%2Flo1.in%2Fca%2Fcnnn.png",CNN INTERNATIONAL FHD
 https://sxcce.dpdns.org/live/32221.m3u8
-#EXTINF:-1 tvg-id="MSNBC.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/msnn.png",MSNBC HD
+#EXTINF:-1 tvg-id="MSNBC.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/msnn.png",MSNBC HD
 https://sxcce.dpdns.org/live/32215.m3u8
-#EXTINF:-1 tvg-id="CNBC.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/d8070da9fbd4db55.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fbc%2FCNBC_2025.svg%2F960px-CNBC_2025.svg.png&f=https%3A%2F%2Flo1.in%2Fca%2Fcnbcc.png",CNBC HD
+#EXTINF:-1 tvg-id="CNBC.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/d8070da9fbd4db55.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fbc%2FCNBC_2025.svg%2F960px-CNBC_2025.svg.png&f=https%3A%2F%2Flo1.in%2Fca%2Fcnbcc.png",CNBC HD
 https://sxcce.dpdns.org/live/32218.m3u8
-#EXTINF:-1 tvg-id="The.Weather.Channel.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/PIaNjfa.png",THE WEATHER CHANNEL HD
+#EXTINF:-1 tvg-id="The.Weather.Channel.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/PIaNjfa.png",THE WEATHER CHANNEL HD
 https://sxcce.dpdns.org/live/32227.m3u8
-#EXTINF:-1 tvg-id="HLN.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/d6054122e5eeca00.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F4f%2FHLN_%2528TV_network%2529_2017_logo.svg%2F960px-HLN_%2528TV_network%2529_2017_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fhlnn.png",HLN HD
+#EXTINF:-1 tvg-id="HLN.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/d6054122e5eeca00.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F4f%2FHLN_%2528TV_network%2529_2017_logo.svg%2F960px-HLN_%2528TV_network%2529_2017_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fhlnn.png",HLN HD
 https://sxcce.dpdns.org/live/50580.m3u8
-#EXTINF:-1 tvg-id="ABC.News.Live.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/b25df0a0b6852fb9.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F63%2FABC_News_Live_logo_2021.svg%2F960px-ABC_News_Live_logo_2021.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fabcnn.png",ABC NEWS LIVE HD
+#EXTINF:-1 tvg-id="ABC.News.Live.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/b25df0a0b6852fb9.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F63%2FABC_News_Live_logo_2021.svg%2F960px-ABC_News_Live_logo_2021.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fabcnn.png",ABC NEWS LIVE HD
 https://sxcce.dpdns.org/live/32233.m3u8
-#EXTINF:-1 tvg-id="NewsNation.us2" group-title="Live US (Extra)" tvg-logo="https://thehill.com/wp-content/uploads/sites/2/2025/08/NN-Stacked-Logo_Blue_1400x787.png",NEWS NATION HD (EAST)
+#EXTINF:-1 tvg-id="NewsNation.us2" group-title="Cable TV" tvg-logo="https://thehill.com/wp-content/uploads/sites/2/2025/08/NN-Stacked-Logo_Blue_1400x787.png",NEWS NATION HD (EAST)
 https://sxcce.dpdns.org/live/6884.m3u8
-#EXTINF:-1 tvg-id="NewsNation.us2" group-title="Live US (Extra)" tvg-logo="https://thehill.com/wp-content/uploads/sites/2/2025/08/NN-Stacked-Logo_Blue_1400x787.png",NEWS NATION HD (WEST)
+#EXTINF:-1 tvg-id="NewsNation.us2" group-title="Cable TV" tvg-logo="https://thehill.com/wp-content/uploads/sites/2/2025/08/NN-Stacked-Logo_Blue_1400x787.png",NEWS NATION HD (WEST)
 https://sxcce.dpdns.org/live/6885.m3u8
-#EXTINF:-1 tvg-id="Bloomberg.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/blomm.png",BLOOMBERG HD
+#EXTINF:-1 tvg-id="Bloomberg.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/blomm.png",BLOOMBERG HD
 https://sxcce.dpdns.org/live/32225.m3u8
-#EXTINF:-1 tvg-id="BBC.America.HD.us2" group-title="Live US (Extra)" tvg-logo="https://imgx.fubo.tv/station_logos/bbc-america_c.png",BBC AMERICA HD (EAST)
+#EXTINF:-1 tvg-id="BBC.America.HD.us2" group-title="Cable TV" tvg-logo="https://imgx.fubo.tv/station_logos/bbc-america_c.png",BBC AMERICA HD (EAST)
 https://sxcce.dpdns.org/live/2206.m3u8
-#EXTINF:-1 tvg-id="CNBC.World.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/39519858f3119a33.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fee%2FCNBC_World_2025.svg%2F960px-CNBC_World_2025.svg.png&f=https%3A%2F%2Flo1.in%2Fca%2Fcnbcc.png",CNBC WORLD
+#EXTINF:-1 tvg-id="CNBC.World.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/39519858f3119a33.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fee%2FCNBC_World_2025.svg%2F960px-CNBC_World_2025.svg.png&f=https%3A%2F%2Flo1.in%2Fca%2Fcnbcc.png",CNBC WORLD
 https://sxcce.dpdns.org/live/32217.m3u8
-#EXTINF:-1 tvg-id="Newsy.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/482f18aa5e4fd0f5.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F69%2FNewsy_2021.svg%2F960px-Newsy_2021.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fnewyy.png",NEWSY HD
+#EXTINF:-1 tvg-id="Newsy.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/482f18aa5e4fd0f5.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F69%2FNewsy_2021.svg%2F960px-Newsy_2021.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fnewyy.png",NEWSY HD
 https://sxcce.dpdns.org/live/32219.m3u8
-#EXTINF:-1 tvg-id="CSPAN2.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/9B6XIQC.png",C-SPAN 2 HD
+#EXTINF:-1 tvg-id="CSPAN2.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/9B6XIQC.png",C-SPAN 2 HD
 https://sxcce.dpdns.org/live/32230.m3u8
-#EXTINF:-1 tvg-id="CSPAN3.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/JVNI8tg.png",C-SPAN 3 HD
+#EXTINF:-1 tvg-id="CSPAN3.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/JVNI8tg.png",C-SPAN 3 HD
 https://sxcce.dpdns.org/live/35450.m3u8
-#EXTINF:-1 tvg-id="ESTRELLA.NEWS.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/HRrkhLq.png",ESTRELLA NEWS FHD
+#EXTINF:-1 tvg-id="ESTRELLA.NEWS.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/HRrkhLq.png",ESTRELLA NEWS FHD
 https://sxcce.dpdns.org/live/18653.m3u8
-#EXTINF:-1 tvg-id="News.12.Brooklyn.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/fvcOzzK.png",NEWS 12 BROOKLYN
+#EXTINF:-1 tvg-id="News.12.Brooklyn.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/fvcOzzK.png",NEWS 12 BROOKLYN
 https://sxcce.dpdns.org/live/32684.m3u8
-#EXTINF:-1 tvg-id="News.12.Connecticut.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/bdd3df2331d6c16b.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F7a%2FNews_12_logo_2019.png%2F960px-News_12_logo_2019.png&f=https%3A%2F%2Flo1.in%2Fus%2Fnes12d.png",NEWS 12 CONNECTICUT
+#EXTINF:-1 tvg-id="News.12.Connecticut.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/bdd3df2331d6c16b.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F7a%2FNews_12_logo_2019.png%2F960px-News_12_logo_2019.png&f=https%3A%2F%2Flo1.in%2Fus%2Fnes12d.png",NEWS 12 CONNECTICUT
 https://sxcce.dpdns.org/live/32685.m3u8
-#EXTINF:-1 tvg-id="News.12.Hudson.Valley.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/bdd3df2331d6c16b.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F7a%2FNews_12_logo_2019.png%2F960px-News_12_logo_2019.png&f=https%3A%2F%2Flo1.in%2Fus%2Fnes12h.png",NEWS 12 HUDSON VALLEY
+#EXTINF:-1 tvg-id="News.12.Hudson.Valley.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/bdd3df2331d6c16b.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F7a%2FNews_12_logo_2019.png%2F960px-News_12_logo_2019.png&f=https%3A%2F%2Flo1.in%2Fus%2Fnes12h.png",NEWS 12 HUDSON VALLEY
 https://sxcce.dpdns.org/live/32686.m3u8
-#EXTINF:-1 tvg-id="News.12.Long.Island.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/bdd3df2331d6c16b.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F7a%2FNews_12_logo_2019.png%2F960px-News_12_logo_2019.png&f=https%3A%2F%2Flo1.in%2Fus%2Fnes12l.png",NEWS 12 LONG ISLAND
+#EXTINF:-1 tvg-id="News.12.Long.Island.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/bdd3df2331d6c16b.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F7a%2FNews_12_logo_2019.png%2F960px-News_12_logo_2019.png&f=https%3A%2F%2Flo1.in%2Fus%2Fnes12l.png",NEWS 12 LONG ISLAND
 https://sxcce.dpdns.org/live/32687.m3u8
-#EXTINF:-1 tvg-id="News.12.New.Jersey.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/bdd3df2331d6c16b.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F7a%2FNews_12_logo_2019.png%2F960px-News_12_logo_2019.png&f=https%3A%2F%2Flo1.in%2Fus%2Fnes12n.png",NEWS 12 NEW JERSEY
+#EXTINF:-1 tvg-id="News.12.New.Jersey.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/bdd3df2331d6c16b.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F7a%2FNews_12_logo_2019.png%2F960px-News_12_logo_2019.png&f=https%3A%2F%2Flo1.in%2Fus%2Fnes12n.png",NEWS 12 NEW JERSEY
 https://sxcce.dpdns.org/live/32688.m3u8
-#EXTINF:-1 tvg-id="News.12.Westchester.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/bdd3df2331d6c16b.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F7a%2FNews_12_logo_2019.png%2F960px-News_12_logo_2019.png&f=https%3A%2F%2Flo1.in%2Fus%2Fnes12w.png",NEWS 12 WESTCHESTER
+#EXTINF:-1 tvg-id="News.12.Westchester.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/bdd3df2331d6c16b.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F7a%2FNews_12_logo_2019.png%2F960px-News_12_logo_2019.png&f=https%3A%2F%2Flo1.in%2Fus%2Fnes12w.png",NEWS 12 WESTCHESTER
 https://sxcce.dpdns.org/live/32690.m3u8
-#EXTINF:-1 tvg-id="The.Nest.us2" group-title="Live US (Extra)" tvg-logo="https://iili.io/JGqD21e.png",THE NEST HD
+#EXTINF:-1 tvg-id="The.Nest.us2" group-title="Cable TV" tvg-logo="https://iili.io/JGqD21e.png",THE NEST HD
 https://sxcce.dpdns.org/live/1412220.m3u8
-#EXTINF:-1 tvg-id="American.Heroes.Channel.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/18bddee12244a82e.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F75%2FAmerican_Heroes_Channel_logo.svg%2F960px-American_Heroes_Channel_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fahero0.png",AMERICAN HEROES CHANNEL HD
+#EXTINF:-1 tvg-id="American.Heroes.Channel.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/18bddee12244a82e.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F75%2FAmerican_Heroes_Channel_logo.svg%2F960px-American_Heroes_Channel_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fahero0.png",AMERICAN HEROES CHANNEL HD
 https://sxcce.dpdns.org/live/2204.m3u8
-#EXTINF:-1 tvg-id="Antenna.TV.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/ocs2DeU.png",ANTENNA TV HD
+#EXTINF:-1 tvg-id="Antenna.TV.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/ocs2DeU.png",ANTENNA TV HD
 https://sxcce.dpdns.org/live/219152.m3u8
-#EXTINF:-1 tvg-id="Bounce.TV.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/bonc.png",BOUNCE TV HD
+#EXTINF:-1 tvg-id="Bounce.TV.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/bonc.png",BOUNCE TV HD
 https://sxcce.dpdns.org/live/31923.m3u8
-#EXTINF:-1 tvg-id="Cleo.TV.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/US0T6DC.png",CLEO TV HD
+#EXTINF:-1 tvg-id="Cleo.TV.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/US0T6DC.png",CLEO TV HD
 https://sxcce.dpdns.org/live/1278368.m3u8
-#EXTINF:-1 tvg-id="CMT.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/S7DOpdY.png",CMT [WEST]
+#EXTINF:-1 tvg-id="CMT.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/S7DOpdY.png",CMT [WEST]
 https://sxcce.dpdns.org/live/935288.m3u8
-#EXTINF:-1 tvg-id="CMT.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/S7DOpdY.png",CMT HD
+#EXTINF:-1 tvg-id="CMT.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/S7DOpdY.png",CMT HD
 https://sxcce.dpdns.org/live/31933.m3u8
-#EXTINF:-1 tvg-id="Comedy.Central.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/uk/cmdcen.png",COMEDY CENTRAL EAST HD
+#EXTINF:-1 tvg-id="Comedy.Central.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/uk/cmdcen.png",COMEDY CENTRAL EAST HD
 https://sxcce.dpdns.org/live/31932.m3u8
-#EXTINF:-1 tvg-id="Comedy.Central.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/b7cb2ea126d629a6.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Faa%2FComedy_Central_2018.svg%2F960px-Comedy_Central_2018.svg.png&f=https%3A%2F%2Flo1.in%2Fuk%2Fcmdcen.png",COMEDY CENTRAL HD [WEST]
+#EXTINF:-1 tvg-id="Comedy.Central.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/b7cb2ea126d629a6.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Faa%2FComedy_Central_2018.svg%2F960px-Comedy_Central_2018.svg.png&f=https%3A%2F%2Flo1.in%2Fuk%2Fcmdcen.png",COMEDY CENTRAL HD [WEST]
 https://sxcce.dpdns.org/live/5333.m3u8
-#EXTINF:-1 tvg-id="Cooking.Channel.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/34b37b81538a9dc8.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F39%2FCooking_Channel.svg%2F960px-Cooking_Channel.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fcook.png",COOKING CHANNEL HD
+#EXTINF:-1 tvg-id="Cooking.Channel.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/34b37b81538a9dc8.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F39%2FCooking_Channel.svg%2F960px-Cooking_Channel.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fcook.png",COOKING CHANNEL HD
 https://sxcce.dpdns.org/live/31898.m3u8
-#EXTINF:-1 tvg-id="Court.TV.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/jOKA735.png",COURT TV FHD
+#EXTINF:-1 tvg-id="Court.TV.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/jOKA735.png",COURT TV FHD
 https://sxcce.dpdns.org/live/31929.m3u8
-#EXTINF:-1 tvg-id="DOG.TV.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/dRKis0F.png",DOG TV FHD
+#EXTINF:-1 tvg-id="DOG.TV.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/dRKis0F.png",DOG TV FHD
 https://sxcce.dpdns.org/live/2208.m3u8
-#EXTINF:-1 tvg-id="Estrella.TV.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/2379719de6bb2e84.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F22%2FEstrella_TV_Logo_2020.png%2F500px-Estrella_TV_Logo_2020.png&f=https%3A%2F%2Flo1.in%2Fus%2Fflg.png",ESTRELLA TV FHD
+#EXTINF:-1 tvg-id="Estrella.TV.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/2379719de6bb2e84.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F22%2FEstrella_TV_Logo_2020.png%2F500px-Estrella_TV_Logo_2020.png&f=https%3A%2F%2Flo1.in%2Fus%2Fflg.png",ESTRELLA TV FHD
 https://sxcce.dpdns.org/live/18886.m3u8
-#EXTINF:-1 tvg-id="FM.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/5793f34e373302f3.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fc0%2FFuse_Music.svg%2F250px-Fuse_Music.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Ffm.png",FM FHD
+#EXTINF:-1 tvg-id="FM.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/5793f34e373302f3.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fc0%2FFuse_Music.svg%2F250px-Fuse_Music.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Ffm.png",FM FHD
 https://sxcce.dpdns.org/live/31915.m3u8
-#EXTINF:-1 tvg-id="Food.Network.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/db8b2cdad86903b4.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff9%2FFood_Network_New_Logo.png%2F960px-Food_Network_New_Logo.png&f=https%3A%2F%2Flo1.in%2Fus%2Ffoodn.png",FOOD NETWORK HD (EAST)
+#EXTINF:-1 tvg-id="Food.Network.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/db8b2cdad86903b4.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff9%2FFood_Network_New_Logo.png%2F960px-Food_Network_New_Logo.png&f=https%3A%2F%2Flo1.in%2Fus%2Ffoodn.png",FOOD NETWORK HD (EAST)
 https://sxcce.dpdns.org/live/31901.m3u8
-#EXTINF:-1 tvg-id="Food.Network.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/db8b2cdad86903b4.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff9%2FFood_Network_New_Logo.png%2F960px-Food_Network_New_Logo.png&f=https%3A%2F%2Flo1.in%2Fus%2Ffoodn.png",FOOD NETWORK HD (WEST)
+#EXTINF:-1 tvg-id="Food.Network.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/db8b2cdad86903b4.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff9%2FFood_Network_New_Logo.png%2F960px-Food_Network_New_Logo.png&f=https%3A%2F%2Flo1.in%2Fus%2Ffoodn.png",FOOD NETWORK HD (WEST)
 https://sxcce.dpdns.org/live/31902.m3u8
-#EXTINF:-1 tvg-id="Freeform.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/e05f2efcc5559307.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F2b%2FFreeform_2022_pink.svg%2F1920px-Freeform_2022_pink.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Ffreo.png",FREEFORM HD [EAST]
+#EXTINF:-1 tvg-id="Freeform.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/e05f2efcc5559307.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F2b%2FFreeform_2022_pink.svg%2F1920px-Freeform_2022_pink.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Ffreo.png",FREEFORM HD [EAST]
 https://sxcce.dpdns.org/live/31922.m3u8
-#EXTINF:-1 tvg-id="Freeform.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/e05f2efcc5559307.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F2b%2FFreeform_2022_pink.svg%2F1920px-Freeform_2022_pink.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fflg.png",FREEFORM HD [WEST]
+#EXTINF:-1 tvg-id="Freeform.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/e05f2efcc5559307.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F2b%2FFreeform_2022_pink.svg%2F1920px-Freeform_2022_pink.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fflg.png",FREEFORM HD [WEST]
 https://sxcce.dpdns.org/live/5288.m3u8
-#EXTINF:-1 tvg-id="Game.Show.Network.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/2ac183bce9fafc11.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fc8%2FGame_Show_Network_2018.svg%2F960px-Game_Show_Network_2018.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fgame.png",GAME SHOW NETWORK HD
+#EXTINF:-1 tvg-id="Game.Show.Network.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/2ac183bce9fafc11.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fc8%2FGame_Show_Network_2018.svg%2F960px-Game_Show_Network_2018.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fgame.png",GAME SHOW NETWORK HD
 https://sxcce.dpdns.org/live/32104.m3u8
-#EXTINF:-1 tvg-id="GOD.TV.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/gdtv.png",GOD TV HD+
+#EXTINF:-1 tvg-id="GOD.TV.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/gdtv.png",GOD TV HD+
 https://sxcce.dpdns.org/live/31903.m3u8
-#EXTINF:-1 tvg-id="Hallmark.Channel.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/85fa5ff1c8ae1fe4.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F53%2FHallmark_Channel.svg%2F960px-Hallmark_Channel.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fhallmr.png",HALLMARK CHANNEL HD
+#EXTINF:-1 tvg-id="Hallmark.Channel.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/85fa5ff1c8ae1fe4.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F53%2FHallmark_Channel.svg%2F960px-Hallmark_Channel.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fhallmr.png",HALLMARK CHANNEL HD
 https://sxcce.dpdns.org/live/31913.m3u8
-#EXTINF:-1 tvg-id="HSN2.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/qCJ9Poe.png",HSN 2 SD
+#EXTINF:-1 tvg-id="HSN2.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/qCJ9Poe.png",HSN 2 SD
 https://sxcce.dpdns.org/live/4148.m3u8
-#EXTINF:-1 tvg-id="Laff.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/e45b7e2d1bec0bce.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F1e%2FLAFF_logo.png%2F960px-LAFF_logo.png&f=https%3A%2F%2Flo1.in%2Fus%2Flaff.png",LAFF FHD
+#EXTINF:-1 tvg-id="Laff.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/e45b7e2d1bec0bce.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F1e%2FLAFF_logo.png%2F960px-LAFF_logo.png&f=https%3A%2F%2Flo1.in%2Fus%2Flaff.png",LAFF FHD
 https://sxcce.dpdns.org/live/190644.m3u8
-#EXTINF:-1 tvg-id="Law.and.Crime.us2" group-title="Live US (Extra)" tvg-logo="https://yt3.googleusercontent.com/CRP3YudPa55QypbDnIvuh3erLZTsn2HK8ESR-2fJFFiLJVf7US2CKQELCKK_UowmHA3wCjAdxg=s512-c-k-c0x00ffffff-no-rj",LAW AND CRIME HD
+#EXTINF:-1 tvg-id="Law.and.Crime.us2" group-title="Cable TV" tvg-logo="https://yt3.googleusercontent.com/CRP3YudPa55QypbDnIvuh3erLZTsn2HK8ESR-2fJFFiLJVf7US2CKQELCKK_UowmHA3wCjAdxg=s512-c-k-c0x00ffffff-no-rj",LAW AND CRIME HD
 https://sxcce.dpdns.org/live/31921.m3u8
-#EXTINF:-1 tvg-id="Lifetime.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/9f1e6c8ab6d41f7c.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9c%2FLogo_Lifetime_2020.svg%2F960px-Logo_Lifetime_2020.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Flftm.png",LIFETIME HD
+#EXTINF:-1 tvg-id="Lifetime.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/9f1e6c8ab6d41f7c.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9c%2FLogo_Lifetime_2020.svg%2F960px-Logo_Lifetime_2020.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Flftm.png",LIFETIME HD
 https://sxcce.dpdns.org/live/31911.m3u8
-#EXTINF:-1 tvg-id="LMN.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/BWmqYTO.png",LMN HD
+#EXTINF:-1 tvg-id="LMN.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/BWmqYTO.png",LMN HD
 https://sxcce.dpdns.org/live/4147.m3u8
-#EXTINF:-1 tvg-id="Oprah.Winfrey.Network.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/100eef95c0c2199d.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F19%2FOWN_2011_logo.svg%2F960px-OWN_2011_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Foprw.png",OPRAH WINFREY NETWORK HD
+#EXTINF:-1 tvg-id="Oprah.Winfrey.Network.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/100eef95c0c2199d.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F19%2FOWN_2011_logo.svg%2F960px-OWN_2011_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Foprw.png",OPRAH WINFREY NETWORK HD
 https://sxcce.dpdns.org/live/31912.m3u8
-#EXTINF:-1 tvg-id="POP.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/XySNnh0.png",POP [WEST]
+#EXTINF:-1 tvg-id="POP.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/XySNnh0.png",POP [WEST]
 https://sxcce.dpdns.org/live/935282.m3u8
-#EXTINF:-1 tvg-id="POP.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/XySNnh0.png",POP HD
+#EXTINF:-1 tvg-id="POP.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/XySNnh0.png",POP HD
 https://sxcce.dpdns.org/live/2211.m3u8
-#EXTINF:-1 tvg-id="QVC2.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/342c1136192e7355.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F31%2FQVC_logo_2019.svg%2F960px-QVC_logo_2019.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fqvc2.png",QVC 2 FHD
+#EXTINF:-1 tvg-id="QVC2.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/342c1136192e7355.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F31%2FQVC_logo_2019.svg%2F960px-QVC_logo_2019.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fqvc2.png",QVC 2 FHD
 https://sxcce.dpdns.org/live/31909.m3u8
-#EXTINF:-1 tvg-id="QVC3.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/edswdOO.png",QVC 3 HD
+#EXTINF:-1 tvg-id="QVC3.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/edswdOO.png",QVC 3 HD
 https://sxcce.dpdns.org/live/31919.m3u8
-#EXTINF:-1 tvg-id="Revolt.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/eaYnGpH.png",REVOLT HD
+#EXTINF:-1 tvg-id="Revolt.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/eaYnGpH.png",REVOLT HD
 https://sxcce.dpdns.org/live/31908.m3u8
-#EXTINF:-1 tvg-id="Tastemade.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/xP7Ehn8.png",TASTEMADE FHD
+#EXTINF:-1 tvg-id="Tastemade.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/xP7Ehn8.png",TASTEMADE FHD
 https://sxcce.dpdns.org/live/31899.m3u8
-#EXTINF:-1 tvg-id="The.Cowboy.Channel.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/417e86dae91d545c.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2F1%2F1f%2FThe_Cowboy_Channel.png&f=https%3A%2F%2Flo1.in%2Fus%2Fthc.png",THE COWBOY CHANNEL FHD
+#EXTINF:-1 tvg-id="The.Cowboy.Channel.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/417e86dae91d545c.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2F1%2F1f%2FThe_Cowboy_Channel.png&f=https%3A%2F%2Flo1.in%2Fus%2Fthc.png",THE COWBOY CHANNEL FHD
 https://sxcce.dpdns.org/live/50568.m3u8
-#EXTINF:-1 tvg-id="The.First.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/flg.png",THE FIRST
+#EXTINF:-1 tvg-id="The.First.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/flg.png",THE FIRST
 https://sxcce.dpdns.org/live/18927.m3u8
-#EXTINF:-1 tvg-id="The.Word.Network.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/ltFBrrj.png",THE WORD NETWORK
+#EXTINF:-1 tvg-id="The.Word.Network.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/ltFBrrj.png",THE WORD NETWORK
 https://sxcce.dpdns.org/live/1203680.m3u8
-#EXTINF:-1 tvg-id="truTV.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/f60366adc44edbaa.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F36%2FTruTV_2014.svg%2F960px-TruTV_2014.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Ftru.png",TRU TV (East) FHD
+#EXTINF:-1 tvg-id="truTV.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/f60366adc44edbaa.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F36%2FTruTV_2014.svg%2F960px-TruTV_2014.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Ftru.png",TRU TV (East) FHD
 https://sxcce.dpdns.org/live/31928.m3u8
-#EXTINF:-1 tvg-id="truTV.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/f60366adc44edbaa.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F36%2FTruTV_2014.svg%2F960px-TruTV_2014.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Ftru.png",Tru TV (West) HD
+#EXTINF:-1 tvg-id="truTV.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/f60366adc44edbaa.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F36%2FTruTV_2014.svg%2F960px-TruTV_2014.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Ftru.png",Tru TV (West) HD
 https://sxcce.dpdns.org/live/5426.m3u8
-#EXTINF:-1 tvg-id="TV.Land.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/tvl.png",TV LAND EAST HD
+#EXTINF:-1 tvg-id="TV.Land.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/tvl.png",TV LAND EAST HD
 https://sxcce.dpdns.org/live/32178.m3u8
-#EXTINF:-1 tvg-id="TV.Land.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/VNNS4mF.png",TV LAND HD [WEST]
+#EXTINF:-1 tvg-id="TV.Land.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/VNNS4mF.png",TV LAND HD [WEST]
 https://sxcce.dpdns.org/live/5289.m3u8
-#EXTINF:-1 tvg-id="UNIVERSO.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/RZ8pIKe.png",UNIVERSO SD
+#EXTINF:-1 tvg-id="UNIVERSO.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/RZ8pIKe.png",UNIVERSO SD
 https://sxcce.dpdns.org/live/4135.m3u8
-#EXTINF:-1 tvg-id="UPtv.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/AvR9LSn.png",UP TV
+#EXTINF:-1 tvg-id="UPtv.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/AvR9LSn.png",UP TV
 https://sxcce.dpdns.org/live/32536.m3u8
-#EXTINF:-1 tvg-id="UPtv.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/AvR9LSn.png",UPTV
+#EXTINF:-1 tvg-id="UPtv.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/AvR9LSn.png",UPTV
 https://sxcce.dpdns.org/live/1264912.m3u8
-#EXTINF:-1 tvg-id="USA.Network.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/usw.png",USA NETWORK EAST HD
+#EXTINF:-1 tvg-id="USA.Network.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/usw.png",USA NETWORK EAST HD
 https://sxcce.dpdns.org/live/2213.m3u8
-#EXTINF:-1 tvg-id="USA.Network.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/usw.png",USA NETWORK WEST HD
+#EXTINF:-1 tvg-id="USA.Network.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/usw.png",USA NETWORK WEST HD
 https://sxcce.dpdns.org/live/18619.m3u8
-#EXTINF:-1 tvg-id="VH1.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/usa/vh1.png",VH1 EAST
+#EXTINF:-1 tvg-id="VH1.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/usa/vh1.png",VH1 EAST
 https://sxcce.dpdns.org/live/32083.m3u8
-#EXTINF:-1 tvg-id="VH1.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/usa/vh1.png",VH1 West
+#EXTINF:-1 tvg-id="VH1.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/usa/vh1.png",VH1 West
 https://sxcce.dpdns.org/live/1272015.m3u8
-#EXTINF:-1 tvg-id="Vice.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/vice0.png",VICE HD
+#EXTINF:-1 tvg-id="Vice.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/vice0.png",VICE HD
 https://sxcce.dpdns.org/live/31906.m3u8
-#EXTINF:-1 tvg-id="Victory.Channel.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/JvH5EdV.png",VICTORY CHANNEL
+#EXTINF:-1 tvg-id="Victory.Channel.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/JvH5EdV.png",VICTORY CHANNEL
 https://sxcce.dpdns.org/live/935290.m3u8
-#EXTINF:-1 tvg-id="WE.tv.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/d43b3bb204edb94a.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fc5%2FWetv-july-2024-logo.svg%2F3840px-Wetv-july-2024-logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fwet.png",WE TV HD
+#EXTINF:-1 tvg-id="WE.tv.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/d43b3bb204edb94a.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fc5%2FWetv-july-2024-logo.svg%2F3840px-Wetv-july-2024-logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fwet.png",WE TV HD
 https://sxcce.dpdns.org/live/31905.m3u8
-#EXTINF:-1 tvg-id="CHARGE!.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/d0a06f8cb1752bfb.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F0%2F09%2FCharge%2521_network_logo.png%2F960px-Charge%2521_network_logo.png&f=https%3A%2F%2Flo1.in%2Fus%2Fflg.png",CHARGE! HD
+#EXTINF:-1 tvg-id="CHARGE!.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/d0a06f8cb1752bfb.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F0%2F09%2FCharge%2521_network_logo.png%2F960px-Charge%2521_network_logo.png&f=https%3A%2F%2Flo1.in%2Fus%2Fflg.png",CHARGE! HD
 https://sxcce.dpdns.org/live/1444589.m3u8
-#EXTINF:-1 tvg-id="Scares.by.Shudder.us2" group-title="Live US (Extra)" tvg-logo="https://www.bgr.com/bgr/entertainment/freevee-added-5-spooky-new-live-channels-just-in-time-for-halloween/Scares-by-Shudder.jpg",SCARES BY SHUDDER FHD
+#EXTINF:-1 tvg-id="Scares.by.Shudder.us2" group-title="Cable TV" tvg-logo="https://www.bgr.com/bgr/entertainment/freevee-added-5-spooky-new-live-channels-just-in-time-for-halloween/Scares-by-Shudder.jpg",SCARES BY SHUDDER FHD
 https://sxcce.dpdns.org/live/1523233.m3u8
-#EXTINF:-1 tvg-id="BYU-TV.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/mruGyuu.png",BYU TV HD
+#EXTINF:-1 tvg-id="BYU-TV.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/mruGyuu.png",BYU TV HD
 https://sxcce.dpdns.org/live/1523907.m3u8
-#EXTINF:-1 tvg-id="Animal.Planet.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/ce953576baf7997a.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F20%2F2018_Animal_Planet_logo.svg%2F960px-2018_Animal_Planet_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fanpp.png",ANIMAL PLANET HD
+#EXTINF:-1 tvg-id="Animal.Planet.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/ce953576baf7997a.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F20%2F2018_Animal_Planet_logo.svg%2F960px-2018_Animal_Planet_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fanpp.png",ANIMAL PLANET HD
 https://sxcce.dpdns.org/live/31870.m3u8
-#EXTINF:-1 tvg-id="Animal.Planet.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/anpp.png",ANIMAL PLANET WEST HD
+#EXTINF:-1 tvg-id="Animal.Planet.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/anpp.png",ANIMAL PLANET WEST HD
 https://sxcce.dpdns.org/live/31884.m3u8
-#EXTINF:-1 tvg-id="ASPiRE.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/7857d7ecd70f9232.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F88%2FAspire_tv.png%2F960px-Aspire_tv.png&f=https%3A%2F%2Flo1.in%2Fus%2Faprr.png",ASPIRE FHD
+#EXTINF:-1 tvg-id="ASPiRE.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/7857d7ecd70f9232.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F88%2FAspire_tv.png%2F960px-Aspire_tv.png&f=https%3A%2F%2Flo1.in%2Fus%2Faprr.png",ASPIRE FHD
 https://sxcce.dpdns.org/live/31874.m3u8
-#EXTINF:-1 tvg-id="Chasing.Criminals.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/flg.png",CHASING CRIMINALS FHD
+#EXTINF:-1 tvg-id="Chasing.Criminals.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/flg.png",CHASING CRIMINALS FHD
 https://sxcce.dpdns.org/live/18645.m3u8
-#EXTINF:-1 tvg-id="Destination.America.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/de36bd6d561b102e.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F57%2FDestination_America_logo.svg%2F960px-Destination_America_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2FdestT.png",DESTINATION AMERICA HD
+#EXTINF:-1 tvg-id="Destination.America.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/de36bd6d561b102e.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F57%2FDestination_America_logo.svg%2F960px-Destination_America_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2FdestT.png",DESTINATION AMERICA HD
 https://sxcce.dpdns.org/live/31880.m3u8
-#EXTINF:-1 tvg-id="Discovery.Channel.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/dcC.png",DISCOVERY CHANNEL EAST HD
+#EXTINF:-1 tvg-id="Discovery.Channel.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/dcC.png",DISCOVERY CHANNEL EAST HD
 https://sxcce.dpdns.org/live/31879.m3u8
-#EXTINF:-1 tvg-id="Free.Speech.TV.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/Qq6heRq.png",FREE SPEECH TV FHD
+#EXTINF:-1 tvg-id="Free.Speech.TV.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/Qq6heRq.png",FREE SPEECH TV FHD
 https://sxcce.dpdns.org/live/50581.m3u8
-#EXTINF:-1 tvg-id="Haunt.TV.us2" group-title="Live US (Extra)" tvg-logo="https://haunt-tv.com/wp-content/uploads/2022/09/haunt-tv-logo.png",HAUNT TV
+#EXTINF:-1 tvg-id="Haunt.TV.us2" group-title="Cable TV" tvg-logo="https://haunt-tv.com/wp-content/uploads/2022/09/haunt-tv-logo.png",HAUNT TV
 https://sxcce.dpdns.org/live/1100215.m3u8
-#EXTINF:-1 tvg-id="Outdoor.Channel.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/Kh4MWaY.png",OUTDOOR CHANNEL HD
+#EXTINF:-1 tvg-id="Outdoor.Channel.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/Kh4MWaY.png",OUTDOOR CHANNEL HD
 https://sxcce.dpdns.org/live/31871.m3u8
-#EXTINF:-1 tvg-id="Ovation.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/A3o9gvc.png",OVATION HD
+#EXTINF:-1 tvg-id="Ovation.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/A3o9gvc.png",OVATION HD
 https://sxcce.dpdns.org/live/31873.m3u8
-#EXTINF:-1 tvg-id="Pursuit.Channel.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/da125ccac800e1b6.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fd%2Fd6%2FPursuit_Channel_logo.png&f=https%3A%2F%2Flo1.in%2Fus%2Fprrst.png",PURSUIT CHANNEL FHD
+#EXTINF:-1 tvg-id="Pursuit.Channel.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/da125ccac800e1b6.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fd%2Fd6%2FPursuit_Channel_logo.png&f=https%3A%2F%2Flo1.in%2Fus%2Fprrst.png",PURSUIT CHANNEL FHD
 https://sxcce.dpdns.org/live/31872.m3u8
-#EXTINF:-1 tvg-id="Cinemax.Action.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/2cb63939cba6a05d.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fthumb%2F7%2F78%2FCinemax_Action_Logo.png%2F960px-Cinemax_Action_Logo.png&f=https%3A%2F%2Flo1.in%2Fus%2Fcimx.png",CINEMAX ACTION HD
+#EXTINF:-1 tvg-id="Cinemax.Action.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/2cb63939cba6a05d.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fthumb%2F7%2F78%2FCinemax_Action_Logo.png%2F960px-Cinemax_Action_Logo.png&f=https%3A%2F%2Flo1.in%2Fus%2Fcimx.png",CINEMAX ACTION HD
 https://sxcce.dpdns.org/live/31176.m3u8
-#EXTINF:-1 tvg-id="Cinemax.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/cime.png",CINEMAX EAST FHD
+#EXTINF:-1 tvg-id="Cinemax.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/cime.png",CINEMAX EAST FHD
 https://sxcce.dpdns.org/live/32198.m3u8
-#EXTINF:-1 tvg-id="Cinemax.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/cin.png",CINEMAX WEST HD
+#EXTINF:-1 tvg-id="Cinemax.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/cin.png",CINEMAX WEST HD
 https://sxcce.dpdns.org/live/31175.m3u8
-#EXTINF:-1 tvg-id="CINEVAULT.Westerns.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/K1W137J.png",CINEVAULT WESTERNS FHD
+#EXTINF:-1 tvg-id="CINEVAULT.Westerns.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/K1W137J.png",CINEVAULT WESTERNS FHD
 https://sxcce.dpdns.org/live/18744.m3u8
-#EXTINF:-1 tvg-id="AMC.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/06ea2471e1a40eef.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F34%2FAMC_logo_2019.svg%2F960px-AMC_logo_2019.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Famc.png",AMC HD
+#EXTINF:-1 tvg-id="AMC.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/06ea2471e1a40eef.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F34%2FAMC_logo_2019.svg%2F960px-AMC_logo_2019.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Famc.png",AMC HD
 https://sxcce.dpdns.org/live/32213.m3u8
-#EXTINF:-1 tvg-id="AMC.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/06ea2471e1a40eef.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F34%2FAMC_logo_2019.svg%2F960px-AMC_logo_2019.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Famc.png",AMC [WEST]
+#EXTINF:-1 tvg-id="AMC.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/06ea2471e1a40eef.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F34%2FAMC_logo_2019.svg%2F960px-AMC_logo_2019.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Famc.png",AMC [WEST]
 https://sxcce.dpdns.org/live/935277.m3u8
-#EXTINF:-1 tvg-id="BET.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/d82474ed2ef755be.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fbd%2FBET-2021Logo.svg%2F960px-BET-2021Logo.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fbet1.png",BET (EAST)
+#EXTINF:-1 tvg-id="BET.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/d82474ed2ef755be.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fbd%2FBET-2021Logo.svg%2F960px-BET-2021Logo.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fbet1.png",BET (EAST)
 https://sxcce.dpdns.org/live/32084.m3u8
-#EXTINF:-1 tvg-id="BET.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/d82474ed2ef755be.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fbd%2FBET-2021Logo.svg%2F960px-BET-2021Logo.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fbet1.png",BET (WEST)
+#EXTINF:-1 tvg-id="BET.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/d82474ed2ef755be.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fbd%2FBET-2021Logo.svg%2F960px-BET-2021Logo.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fbet1.png",BET (WEST)
 https://sxcce.dpdns.org/live/32207.m3u8
-#EXTINF:-1 tvg-id="Universal.Crime.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/OwSlGMu.png",UNIVERSAL CRIME HD
+#EXTINF:-1 tvg-id="Universal.Crime.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/OwSlGMu.png",UNIVERSAL CRIME HD
 https://sxcce.dpdns.org/live/18633.m3u8
-#EXTINF:-1 tvg-id="5.StarMAX.HD.East.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/usa/5s.png",5 STAR MAX FHD
+#EXTINF:-1 tvg-id="5.StarMAX.HD.East.us2" group-title="Cable TV" tvg-logo="https://lo1.in/usa/5s.png",5 STAR MAX FHD
 https://sxcce.dpdns.org/live/33206.m3u8
-#EXTINF:-1 tvg-id="ActionMAX.HD.us2" group-title="Live US (Extra)" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3709.png",ACTIONMAX HD
+#EXTINF:-1 tvg-id="ActionMAX.HD.us2" group-title="Cable TV" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3709.png",ACTIONMAX HD
 https://sxcce.dpdns.org/live/33207.m3u8
-#EXTINF:-1 tvg-id="Fuse.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/0538809cf0dbc745.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fc2%2FFuse_Black_Logo_2017.png&f=https%3A%2F%2Flo1.in%2Fus%2Ffs.png",FUSE FHD
+#EXTINF:-1 tvg-id="Fuse.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/0538809cf0dbc745.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fc2%2FFuse_Black_Logo_2017.png&f=https%3A%2F%2Flo1.in%2Fus%2Ffs.png",FUSE FHD
 https://sxcce.dpdns.org/live/32182.m3u8
-#EXTINF:-1 tvg-id="FX.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.ibb.co/35wTxjfF/IMG-2451.png",FX HD
+#EXTINF:-1 tvg-id="FX.HD.us2" group-title="Cable TV" tvg-logo="https://i.ibb.co/35wTxjfF/IMG-2451.png",FX HD
 https://sxcce.dpdns.org/live/35457.m3u8
-#EXTINF:-1 tvg-id="FX.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/usa/fxes.png",FX WEST HD
+#EXTINF:-1 tvg-id="FX.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/usa/fxes.png",FX WEST HD
 https://sxcce.dpdns.org/live/32193.m3u8
-#EXTINF:-1 tvg-id="FXX.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/usa/fxx.png",FXX EAST HD
+#EXTINF:-1 tvg-id="FXX.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/usa/fxx.png",FXX EAST HD
 https://sxcce.dpdns.org/live/2209.m3u8
-#EXTINF:-1 tvg-id="FXX.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/flg.png",FXX WEST HD
+#EXTINF:-1 tvg-id="FXX.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/flg.png",FXX WEST HD
 https://sxcce.dpdns.org/live/5283.m3u8
-#EXTINF:-1 tvg-id="PixL.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/flg.png",PIXL HD
+#EXTINF:-1 tvg-id="PixL.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/flg.png",PIXL HD
 https://sxcce.dpdns.org/live/5282.m3u8
-#EXTINF:-1 tvg-id="Paramount.Network.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/c49f7396c7b3585a.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9f%2FParamount_Network.svg%2F960px-Paramount_Network.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fprm.png",PARAMOUNT NETWORK HD (EAST)
+#EXTINF:-1 tvg-id="Paramount.Network.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/c49f7396c7b3585a.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9f%2FParamount_Network.svg%2F960px-Paramount_Network.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fprm.png",PARAMOUNT NETWORK HD (EAST)
 https://sxcce.dpdns.org/live/31869.m3u8
-#EXTINF:-1 tvg-id="Paramount.Network.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/c49f7396c7b3585a.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9f%2FParamount_Network.svg%2F960px-Paramount_Network.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fprm.png",PARAMOUNT NETWORK [WEST]
+#EXTINF:-1 tvg-id="Paramount.Network.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/c49f7396c7b3585a.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9f%2FParamount_Network.svg%2F960px-Paramount_Network.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fprm.png",PARAMOUNT NETWORK [WEST]
 https://sxcce.dpdns.org/live/935280.m3u8
-#EXTINF:-1 tvg-id="Paramount+.with.Showtime.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/0eb2f99c962fdabd.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F0%2F09%2FParamount%252B_with_Showtime_logo.svg%2F960px-Paramount%252B_with_Showtime_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fprm.png",PARAMOUNT+ WITH SHOWTIME (EAST)
+#EXTINF:-1 tvg-id="Paramount+.with.Showtime.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/0eb2f99c962fdabd.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F0%2F09%2FParamount%252B_with_Showtime_logo.svg%2F960px-Paramount%252B_with_Showtime_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fprm.png",PARAMOUNT+ WITH SHOWTIME (EAST)
 https://sxcce.dpdns.org/live/1401992.m3u8
-#EXTINF:-1 tvg-id="Paramount+.with.Showtime.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/0eb2f99c962fdabd.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F0%2F09%2FParamount%252B_with_Showtime_logo.svg%2F960px-Paramount%252B_with_Showtime_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fprm.png",PARAMOUNT+ WITH SHOWTIME (WEST)
+#EXTINF:-1 tvg-id="Paramount+.with.Showtime.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/0eb2f99c962fdabd.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F0%2F09%2FParamount%252B_with_Showtime_logo.svg%2F960px-Paramount%252B_with_Showtime_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fprm.png",PARAMOUNT+ WITH SHOWTIME (WEST)
 https://sxcce.dpdns.org/live/1401993.m3u8
-#EXTINF:-1 tvg-id="Movies!.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/9c4fe4dab1e1e559.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb5%2FMovies%2521_logo.svg%2F960px-Movies%2521_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fflg.png",MOVIES HD
+#EXTINF:-1 tvg-id="Movies!.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/9c4fe4dab1e1e559.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb5%2FMovies%2521_logo.svg%2F960px-Movies%2521_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fflg.png",MOVIES HD
 https://sxcce.dpdns.org/live/18908.m3u8
-#EXTINF:-1 tvg-id="HBO.East.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/98718149914592c7.png?u=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd2%2FHBO_Canada_Logo.png%2F960px-HBO_Canada_Logo.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fhea.png",HBO EAST HD
+#EXTINF:-1 tvg-id="HBO.East.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/98718149914592c7.png?u=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd2%2FHBO_Canada_Logo.png%2F960px-HBO_Canada_Logo.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fhea.png",HBO EAST HD
 https://sxcce.dpdns.org/live/32209.m3u8
-#EXTINF:-1 tvg-id="HBO.East.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/OjisgE1.png",HBO WEST HD
+#EXTINF:-1 tvg-id="HBO.East.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/OjisgE1.png",HBO WEST HD
 https://sxcce.dpdns.org/live/32210.m3u8
-#EXTINF:-1 tvg-id="HBO.Hits.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/b994ea5eb955d557.png?u=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff0%2FHBO_Hits_Logo.svg%2F960px-HBO_Hits_Logo.svg.png&f=https%3A%2F%2Flo1.in%2FMALAY%2Fhbohit.png",HBO HITS [EAST]
+#EXTINF:-1 tvg-id="HBO.Hits.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/b994ea5eb955d557.png?u=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff0%2FHBO_Hits_Logo.svg%2F960px-HBO_Hits_Logo.svg.png&f=https%3A%2F%2Flo1.in%2FMALAY%2Fhbohit.png",HBO HITS [EAST]
 https://sxcce.dpdns.org/live/32208.m3u8
-#EXTINF:-1 tvg-id="HBO.Hits.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/b994ea5eb955d557.png?u=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff0%2FHBO_Hits_Logo.svg%2F960px-HBO_Hits_Logo.svg.png&f=https%3A%2F%2Flo1.in%2FMALAY%2Fhbohit.png",HBO HITS [WEST]
+#EXTINF:-1 tvg-id="HBO.Hits.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/b994ea5eb955d557.png?u=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff0%2FHBO_Hits_Logo.svg%2F960px-HBO_Hits_Logo.svg.png&f=https%3A%2F%2Flo1.in%2FMALAY%2Fhbohit.png",HBO HITS [WEST]
 https://sxcce.dpdns.org/live/1393110.m3u8
-#EXTINF:-1 tvg-id="HBO.Comedy.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/usa/hbc.png",HBO COMEDY EAST FHD
+#EXTINF:-1 tvg-id="HBO.Comedy.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/usa/hbc.png",HBO COMEDY EAST FHD
 https://sxcce.dpdns.org/live/2219.m3u8
-#EXTINF:-1 tvg-id="HBO.Comedy.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/92b1ca693ab6174b.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F34%2FHBO_Comedy_%25282014%2529.svg%2F960px-HBO_Comedy_%25282014%2529.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fhbc.png",HBO COMEDY HD [WEST]
+#EXTINF:-1 tvg-id="HBO.Comedy.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/92b1ca693ab6174b.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F34%2FHBO_Comedy_%25282014%2529.svg%2F960px-HBO_Comedy_%25282014%2529.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fhbc.png",HBO COMEDY HD [WEST]
 https://sxcce.dpdns.org/live/5296.m3u8
-#EXTINF:-1 tvg-id="HBO.Zone.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/usa/hbz.png",HBO ZONE [EAST ]
+#EXTINF:-1 tvg-id="HBO.Zone.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/usa/hbz.png",HBO ZONE [EAST ]
 https://sxcce.dpdns.org/live/2221.m3u8
-#EXTINF:-1 tvg-id="HBO.Zone.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/usa/hbz.png",HBO ZONE [WEST]
+#EXTINF:-1 tvg-id="HBO.Zone.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/usa/hbz.png",HBO ZONE [WEST]
 https://sxcce.dpdns.org/live/5295.m3u8
-#EXTINF:-1 tvg-id="HBO.Signature.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/usa/hbo.png",HBO SIGNATURE EAST HD
+#EXTINF:-1 tvg-id="HBO.Signature.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/usa/hbo.png",HBO SIGNATURE EAST HD
 https://sxcce.dpdns.org/live/35449.m3u8
-#EXTINF:-1 tvg-id="HBO.Signature.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/66acf7952eaa10bb.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9e%2FHBO_Signature.svg%2F960px-HBO_Signature.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fhbo.png",HBO SIGNATURE HD [WEST]
+#EXTINF:-1 tvg-id="HBO.Signature.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/66acf7952eaa10bb.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9e%2FHBO_Signature.svg%2F960px-HBO_Signature.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fhbo.png",HBO SIGNATURE HD [WEST]
 https://sxcce.dpdns.org/live/5294.m3u8
-#EXTINF:-1 tvg-id="MGM+.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/mgm.png",MGM  EAST FHD
+#EXTINF:-1 tvg-id="MGM+.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/mgm.png",MGM  EAST FHD
 https://sxcce.dpdns.org/live/32201.m3u8
-#EXTINF:-1 tvg-id="MGM+.Marquee.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/de8241bf31b9d3bd.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F41%2FMGM%252B_Marquee_2023.svg%2F960px-MGM%252B_Marquee_2023.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Ffxsim.png",MGM+ Marquee HD
+#EXTINF:-1 tvg-id="MGM+.Marquee.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/de8241bf31b9d3bd.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F41%2FMGM%252B_Marquee_2023.svg%2F960px-MGM%252B_Marquee_2023.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Ffxsim.png",MGM+ Marquee HD
 https://sxcce.dpdns.org/live/5328.m3u8
-#EXTINF:-1 tvg-id="MGM+.Drive-In.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/c724da015b109676.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff3%2FMGM%252B_Drive-In_2023.svg%2F960px-MGM%252B_Drive-In_2023.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Ffxsihd.png",MGM+ Drive-In HD
+#EXTINF:-1 tvg-id="MGM+.Drive-In.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/c724da015b109676.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff3%2FMGM%252B_Drive-In_2023.svg%2F960px-MGM%252B_Drive-In_2023.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Ffxsihd.png",MGM+ Drive-In HD
 https://sxcce.dpdns.org/live/5329.m3u8
-#EXTINF:-1 tvg-id="MGM+.Hits.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/dc8ae8d067bd170c.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F28%2FMGM%252B_Hits_2023.svg%2F960px-MGM%252B_Hits_2023.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Ffxsihh.png",MGM+ Hits HD
+#EXTINF:-1 tvg-id="MGM+.Hits.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/dc8ae8d067bd170c.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F28%2FMGM%252B_Hits_2023.svg%2F960px-MGM%252B_Hits_2023.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Ffxsihh.png",MGM+ Hits HD
 https://sxcce.dpdns.org/live/5330.m3u8
-#EXTINF:-1 tvg-id="MGM+.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/usa/fxsihe.png",MGM+ East HD
+#EXTINF:-1 tvg-id="MGM+.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/usa/fxsihe.png",MGM+ East HD
 https://sxcce.dpdns.org/live/5331.m3u8
-#EXTINF:-1 tvg-id="MoviePlex.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/6bd24ebbbd3bccd7.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fee%2FMovieplex_logo.svg%2F960px-Movieplex_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fmvpx.png",MOVIE PLEX HD
+#EXTINF:-1 tvg-id="MoviePlex.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/6bd24ebbbd3bccd7.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fee%2FMovieplex_logo.svg%2F960px-Movieplex_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fmvpx.png",MOVIE PLEX HD
 https://sxcce.dpdns.org/live/50576.m3u8
-#EXTINF:-1 tvg-id="RetroPlex.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/f312a94b361e97ad.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F10%2FRetroplex_logo.svg%2F960px-Retroplex_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Frteo.png",RETRO PLEX FHD
+#EXTINF:-1 tvg-id="RetroPlex.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/f312a94b361e97ad.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F10%2FRetroplex_logo.svg%2F960px-Retroplex_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Frteo.png",RETRO PLEX FHD
 https://sxcce.dpdns.org/live/50578.m3u8
-#EXTINF:-1 tvg-id="RetroPlex.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/f312a94b361e97ad.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F10%2FRetroplex_logo.svg%2F960px-Retroplex_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Frteo.png",RETRO PLEX [WEST]
+#EXTINF:-1 tvg-id="RetroPlex.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/f312a94b361e97ad.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F10%2FRetroplex_logo.svg%2F960px-Retroplex_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Frteo.png",RETRO PLEX [WEST]
 https://sxcce.dpdns.org/live/935293.m3u8
-#EXTINF:-1 tvg-id="IndiePlex.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/bbdec6b90709efaa.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff3%2FIndieplex_logo.svg%2F960px-Indieplex_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Finde.png",INDIE PLEX FHD
+#EXTINF:-1 tvg-id="IndiePlex.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/bbdec6b90709efaa.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff3%2FIndieplex_logo.svg%2F960px-Indieplex_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Finde.png",INDIE PLEX FHD
 https://sxcce.dpdns.org/live/50577.m3u8
-#EXTINF:-1 tvg-id="IFC.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/bQdkyF9.png",IFC HD
+#EXTINF:-1 tvg-id="IFC.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/bQdkyF9.png",IFC HD
 https://sxcce.dpdns.org/live/32181.m3u8
-#EXTINF:-1 tvg-id="INSP.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/YgOC51j.png",INSP HD
+#EXTINF:-1 tvg-id="INSP.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/YgOC51j.png",INSP HD
 https://sxcce.dpdns.org/live/32200.m3u8
-#EXTINF:-1 tvg-id="Syfy.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/syf.png",SYFY East HD
+#EXTINF:-1 tvg-id="Syfy.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/syf.png",SYFY East HD
 https://sxcce.dpdns.org/live/32179.m3u8
-#EXTINF:-1 tvg-id="Syfy.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/4fMWhUE.png",SYFY HD [WEST]
+#EXTINF:-1 tvg-id="Syfy.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/4fMWhUE.png",SYFY HD [WEST]
 https://sxcce.dpdns.org/live/5281.m3u8
-#EXTINF:-1 tvg-id="TNT.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/tnt.png",TNT EAST FHD
+#EXTINF:-1 tvg-id="TNT.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/tnt.png",TNT EAST FHD
 https://sxcce.dpdns.org/live/35456.m3u8
-#EXTINF:-1 tvg-id="TNT.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/usa/tnw.png",TNT WEST FHD
+#EXTINF:-1 tvg-id="TNT.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/usa/tnw.png",TNT WEST FHD
 https://sxcce.dpdns.org/live/31927.m3u8
-#EXTINF:-1 tvg-id="TBS.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/tbs.png",TBS EAST HD
+#EXTINF:-1 tvg-id="TBS.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/tbs.png",TBS EAST HD
 https://sxcce.dpdns.org/live/31897.m3u8
-#EXTINF:-1 tvg-id="TBS.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/tbw.png",TBS WEST FHD
+#EXTINF:-1 tvg-id="TBS.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/tbw.png",TBS WEST FHD
 https://sxcce.dpdns.org/live/31926.m3u8
-#EXTINF:-1 tvg-id="The.Film.Detective.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/yfOwmsP.png",THE FILM DETECTIVE HD
+#EXTINF:-1 tvg-id="The.Film.Detective.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/yfOwmsP.png",THE FILM DETECTIVE HD
 https://sxcce.dpdns.org/live/32176.m3u8
-#EXTINF:-1 tvg-id="Starz.Cinema.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/9120715c3a9817cd.png?u=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fef%2FStarz_Cinema_Logo_2022.svg%2F960px-Starz_Cinema_Logo_2022.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fstrz.png",STARZ CINEMA FHD
+#EXTINF:-1 tvg-id="Starz.Cinema.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/9120715c3a9817cd.png?u=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fef%2FStarz_Cinema_Logo_2022.svg%2F960px-Starz_Cinema_Logo_2022.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fstrz.png",STARZ CINEMA FHD
 https://sxcce.dpdns.org/live/31174.m3u8
-#EXTINF:-1 tvg-id="Starz.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/usa/strzb.png",STARZ EAST FHD
+#EXTINF:-1 tvg-id="Starz.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/usa/strzb.png",STARZ EAST FHD
 https://sxcce.dpdns.org/live/32189.m3u8
-#EXTINF:-1 tvg-id="Starz.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/usa/srzw.png",STARZ WEST FHD
+#EXTINF:-1 tvg-id="Starz.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/usa/srzw.png",STARZ WEST FHD
 https://sxcce.dpdns.org/live/164133.m3u8
-#EXTINF:-1 tvg-id="Starz.Edge.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/usa/stae.png",STARZ EDGE EAST FHD
+#EXTINF:-1 tvg-id="Starz.Edge.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/usa/stae.png",STARZ EDGE EAST FHD
 https://sxcce.dpdns.org/live/2217.m3u8
-#EXTINF:-1 tvg-id="Starz.Comedy.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/usa/strc.png",STARZ COMEDY EAST FHD
+#EXTINF:-1 tvg-id="Starz.Comedy.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/usa/strc.png",STARZ COMEDY EAST FHD
 https://sxcce.dpdns.org/live/2216.m3u8
-#EXTINF:-1 tvg-id="Starz.Encore.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/usa/strzb.png",STARZ ENCORE EAST HD
+#EXTINF:-1 tvg-id="Starz.Encore.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/usa/strzb.png",STARZ ENCORE EAST HD
 https://sxcce.dpdns.org/live/32187.m3u8
-#EXTINF:-1 tvg-id="Starz.Encore.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/usa/strzb.png",STARZ ENCORE WEST HD
+#EXTINF:-1 tvg-id="Starz.Encore.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/usa/strzb.png",STARZ ENCORE WEST HD
 https://sxcce.dpdns.org/live/164134.m3u8
-#EXTINF:-1 tvg-id="Starz.Encore.Black.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/27dc204a13829cc6.png?u=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F20%2FStarz_Encore_Black_Logo_2022.svg%2F960px-Starz_Encore_Black_Logo_2022.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fstrzbbl.png",STARZ ENCORE BLACK FHD
+#EXTINF:-1 tvg-id="Starz.Encore.Black.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/27dc204a13829cc6.png?u=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F20%2FStarz_Encore_Black_Logo_2022.svg%2F960px-Starz_Encore_Black_Logo_2022.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fstrzbbl.png",STARZ ENCORE BLACK FHD
 https://sxcce.dpdns.org/live/32192.m3u8
-#EXTINF:-1 tvg-id="Starz.Encore.Classic.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/710b50f7e3915b02.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fcb%2FStarz_Encore_Classic_Logo_2022.svg%2F960px-Starz_Encore_Classic_Logo_2022.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fstrzbcl.png",STARZ ENCORE CLASSIC FHD
+#EXTINF:-1 tvg-id="Starz.Encore.Classic.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/710b50f7e3915b02.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fcb%2FStarz_Encore_Classic_Logo_2022.svg%2F960px-Starz_Encore_Classic_Logo_2022.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fstrzbcl.png",STARZ ENCORE CLASSIC FHD
 https://sxcce.dpdns.org/live/32191.m3u8
-#EXTINF:-1 tvg-id="Starz.Encore.Family.SD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/3302565a7e323974.png?u=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F43%2FStarz_Encore_Family_Logo_2022.svg%2F960px-Starz_Encore_Family_Logo_2022.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fstrzbf.png",STARZ ENCORE FAMILY FHD
+#EXTINF:-1 tvg-id="Starz.Encore.Family.SD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/3302565a7e323974.png?u=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F43%2FStarz_Encore_Family_Logo_2022.svg%2F960px-Starz_Encore_Family_Logo_2022.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fstrzbf.png",STARZ ENCORE FAMILY FHD
 https://sxcce.dpdns.org/live/32190.m3u8
-#EXTINF:-1 tvg-id="Starz.Encore.Action.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/aac0cd89ec7c192d.png?u=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F93%2FStarz_Encore_Action_Logo_2022.svg%2F960px-Starz_Encore_Action_Logo_2022.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fstrzbac.png",STARZ ENCORE ACTION FHD
+#EXTINF:-1 tvg-id="Starz.Encore.Action.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/aac0cd89ec7c192d.png?u=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F93%2FStarz_Encore_Action_Logo_2022.svg%2F960px-Starz_Encore_Action_Logo_2022.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fstrzbac.png",STARZ ENCORE ACTION FHD
 https://sxcce.dpdns.org/live/32188.m3u8
-#EXTINF:-1 tvg-id="Starz.Encore.Westerns.SD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/usa/stcw1.png",STARZ ENCORE WESTERNS  EAST HD
+#EXTINF:-1 tvg-id="Starz.Encore.Westerns.SD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/usa/stcw1.png",STARZ ENCORE WESTERNS  EAST HD
 https://sxcce.dpdns.org/live/2218.m3u8
-#EXTINF:-1 tvg-id="Starz.in.Black.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/g51a2le.png",STARZ IN BLACK HD
+#EXTINF:-1 tvg-id="Starz.in.Black.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/g51a2le.png",STARZ IN BLACK HD
 https://sxcce.dpdns.org/live/5300.m3u8
-#EXTINF:-1 tvg-id="Starz.Encore.Suspense.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/usa/strz.png",STARZ ENCORE SUSPENSE EAST HD
+#EXTINF:-1 tvg-id="Starz.Encore.Suspense.us2" group-title="Cable TV" tvg-logo="https://lo1.in/usa/strz.png",STARZ ENCORE SUSPENSE EAST HD
 https://sxcce.dpdns.org/live/5301.m3u8
-#EXTINF:-1 tvg-id="Showtime.2.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/shwt.png",SHOWTIME 2 EAST
+#EXTINF:-1 tvg-id="Showtime.2.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/shwt.png",SHOWTIME 2 EAST
 https://sxcce.dpdns.org/live/32184.m3u8
-#EXTINF:-1 tvg-id="Showtime.2.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/6be0545d0e7c3e5b.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F66%2FShowtime_2.svg%2F960px-Showtime_2.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fshwt.png",SHOWTIME 2 (West)
+#EXTINF:-1 tvg-id="Showtime.2.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/6be0545d0e7c3e5b.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F66%2FShowtime_2.svg%2F960px-Showtime_2.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fshwt.png",SHOWTIME 2 (West)
 https://sxcce.dpdns.org/live/907689.m3u8
-#EXTINF:-1 tvg-id="Showtime.Extreme.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/usa/sex.png",SHOWTIME EXTREME EAST HD
+#EXTINF:-1 tvg-id="Showtime.Extreme.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/usa/sex.png",SHOWTIME EXTREME EAST HD
 https://sxcce.dpdns.org/live/32183.m3u8
-#EXTINF:-1 tvg-id="Showtime.Extreme.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/88b826b97aad78c2.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F2c%2FShowtime_Extreme.svg%2F960px-Showtime_Extreme.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fshwt.png",SHOWTIME EXTREME HD [WEST]
+#EXTINF:-1 tvg-id="Showtime.Extreme.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/88b826b97aad78c2.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F2c%2FShowtime_Extreme.svg%2F960px-Showtime_Extreme.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fshwt.png",SHOWTIME EXTREME HD [WEST]
 https://sxcce.dpdns.org/live/5297.m3u8
-#EXTINF:-1 tvg-id="Showtime.Familyzone.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/qwJUawJ.png",SHOWTIME FAMILY ZONE FHD
+#EXTINF:-1 tvg-id="Showtime.Familyzone.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/qwJUawJ.png",SHOWTIME FAMILY ZONE FHD
 https://sxcce.dpdns.org/live/50573.m3u8
-#EXTINF:-1 tvg-id="Showtime.Women.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/usa/stmn.png",SHOWTIME WOMEN EAST
+#EXTINF:-1 tvg-id="Showtime.Women.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/usa/stmn.png",SHOWTIME WOMEN EAST
 https://sxcce.dpdns.org/live/50575.m3u8
-#EXTINF:-1 tvg-id="Showtime.Women.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/0adbb89efb918aa0.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F8a%2FShowtime_Women.svg%2F960px-Showtime_Women.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fstmn.png",SHOWTIME WOMEN (West)
+#EXTINF:-1 tvg-id="Showtime.Women.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/0adbb89efb918aa0.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F8a%2FShowtime_Women.svg%2F960px-Showtime_Women.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fstmn.png",SHOWTIME WOMEN (West)
 https://sxcce.dpdns.org/live/907686.m3u8
-#EXTINF:-1 tvg-id="Showtime.Next.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/usa/stxn.png",SHOWTIME NEXT EAST
+#EXTINF:-1 tvg-id="Showtime.Next.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/usa/stxn.png",SHOWTIME NEXT EAST
 https://sxcce.dpdns.org/live/50574.m3u8
-#EXTINF:-1 tvg-id="Showtime.Next.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/416F1kV.png",SHOWTIME NEXT (West)
+#EXTINF:-1 tvg-id="Showtime.Next.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/416F1kV.png",SHOWTIME NEXT (West)
 https://sxcce.dpdns.org/live/907688.m3u8
-#EXTINF:-1 tvg-id="Showtime.Showcase.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/usa/stx.png",SHOWTIME SHOWCASE FHD EAST
+#EXTINF:-1 tvg-id="Showtime.Showcase.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/usa/stx.png",SHOWTIME SHOWCASE FHD EAST
 https://sxcce.dpdns.org/live/50571.m3u8
-#EXTINF:-1 tvg-id="Showtime.Showcase.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/CLyGvZZ.png",SHOWTIME SHOWCASE (West)
+#EXTINF:-1 tvg-id="Showtime.Showcase.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/CLyGvZZ.png",SHOWTIME SHOWCASE (West)
 https://sxcce.dpdns.org/live/907687.m3u8
-#EXTINF:-1 tvg-id="ScreenPix.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/OCuoHeG.png",SCREENPIX SD
+#EXTINF:-1 tvg-id="ScreenPix.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/OCuoHeG.png",SCREENPIX SD
 https://sxcce.dpdns.org/live/4144.m3u8
-#EXTINF:-1 tvg-id="ScreenPix.Action.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/Ch48icp.png",SCREENPIX ACTION SD
+#EXTINF:-1 tvg-id="ScreenPix.Action.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/Ch48icp.png",SCREENPIX ACTION SD
 https://sxcce.dpdns.org/live/4143.m3u8
-#EXTINF:-1 tvg-id="ScreenPix.Voices.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/49EtpDA.png",SCREENPIX VOICES SD
+#EXTINF:-1 tvg-id="ScreenPix.Voices.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/49EtpDA.png",SCREENPIX VOICES SD
 https://sxcce.dpdns.org/live/4142.m3u8
-#EXTINF:-1 tvg-id="ScreenPix.Westerns.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/q5gMRXw.png",SCREENPIX WESTERNS SD
+#EXTINF:-1 tvg-id="ScreenPix.Westerns.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/q5gMRXw.png",SCREENPIX WESTERNS SD
 https://sxcce.dpdns.org/live/4141.m3u8
-#EXTINF:-1 tvg-id="Great.American.Family.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/2c47eba6dfa814b4.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F82%2FGreat_American_Family_logo.svg%2F1920px-Great_American_Family_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fgreataf.png",GREAT AMERICAN FAMILY HD
+#EXTINF:-1 tvg-id="Great.American.Family.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/2c47eba6dfa814b4.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F82%2FGreat_American_Family_logo.svg%2F1920px-Great_American_Family_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fgreataf.png",GREAT AMERICAN FAMILY HD
 https://sxcce.dpdns.org/live/4858.m3u8
-#EXTINF:-1 tvg-id="Love.Kills.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/flg.png",LOVE KILLS
+#EXTINF:-1 tvg-id="Love.Kills.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/flg.png",LOVE KILLS
 https://sxcce.dpdns.org/live/18896.m3u8
-#EXTINF:-1 tvg-id="Black.Voices.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/flg.png",BLACK VOICES HD
+#EXTINF:-1 tvg-id="Black.Voices.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/flg.png",BLACK VOICES HD
 https://sxcce.dpdns.org/live/18924.m3u8
-#EXTINF:-1 tvg-id="Catchy.Comedy.us2" group-title="Live US (Extra)" tvg-logo="https://i.postimg.cc/X77vrqN9/Catchy-Comedy-logo-svg.png",CATCHY COMEDY
+#EXTINF:-1 tvg-id="Catchy.Comedy.us2" group-title="Cable TV" tvg-logo="https://i.postimg.cc/X77vrqN9/Catchy-Comedy-logo-svg.png",CATCHY COMEDY
 https://sxcce.dpdns.org/live/935286.m3u8
-#EXTINF:-1 tvg-id="Dabl.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/6bdd2a437eed07c2.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fthumb%2Fc%2Fcb%2FDabl_logo.svg%2F960px-Dabl_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fflg.png",DABL HD
+#EXTINF:-1 tvg-id="Dabl.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/6bdd2a437eed07c2.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fthumb%2Fc%2Fcb%2FDabl_logo.svg%2F960px-Dabl_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fflg.png",DABL HD
 https://sxcce.dpdns.org/live/935287.m3u8
-#EXTINF:-1 tvg-id="Nick.Jr.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/nkjr0.png",NICK JR EAST HD
+#EXTINF:-1 tvg-id="Nick.Jr.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/nkjr0.png",NICK JR EAST HD
 https://sxcce.dpdns.org/live/31950.m3u8
-#EXTINF:-1 tvg-id="Nick.Jr.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/nkjr0.png",NICK JR WEST
+#EXTINF:-1 tvg-id="Nick.Jr.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/nkjr0.png",NICK JR WEST
 https://sxcce.dpdns.org/live/907693.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/nkld.png",NICKELODEON EAST HD
+#EXTINF:-1 tvg-id="Nickelodeon.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/nkld.png",NICKELODEON EAST HD
 https://sxcce.dpdns.org/live/31954.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/nkld.png",NICKELODEON WEST HD
+#EXTINF:-1 tvg-id="Nickelodeon.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/nkld.png",NICKELODEON WEST HD
 https://sxcce.dpdns.org/live/907691.m3u8
-#EXTINF:-1 tvg-id="Nicktoons.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/nktt.png",NICKTOONS HD EAST
+#EXTINF:-1 tvg-id="Nicktoons.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/nktt.png",NICKTOONS HD EAST
 https://sxcce.dpdns.org/live/31947.m3u8
-#EXTINF:-1 tvg-id="Nicktoons.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/e8ba539106450f87.png?u=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fbe%2FNicktoons_Logo_2023.svg%2F960px-Nicktoons_Logo_2023.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fnktt.png",NICKTOONS [WEST]
+#EXTINF:-1 tvg-id="Nicktoons.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/e8ba539106450f87.png?u=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fbe%2FNicktoons_Logo_2023.svg%2F960px-Nicktoons_Logo_2023.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fnktt.png",NICKTOONS [WEST]
 https://sxcce.dpdns.org/live/907692.m3u8
-#EXTINF:-1 tvg-id="Teen.Nick.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/teenn.png",TEENNICK EAST HD
+#EXTINF:-1 tvg-id="Teen.Nick.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/teenn.png",TEENNICK EAST HD
 https://sxcce.dpdns.org/live/31948.m3u8
-#EXTINF:-1 tvg-id="Teen.Nick.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/teenn.png",TEENNICK WEST HD
+#EXTINF:-1 tvg-id="Teen.Nick.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/teenn.png",TEENNICK WEST HD
 https://sxcce.dpdns.org/live/907690.m3u8
-#EXTINF:-1 tvg-id="Boomerang.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/149930b6d8ee08a6.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F35%2FBoomerang_2014_logo.svg%2F960px-Boomerang_2014_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fbmrn.png",BOOMERANG HD
+#EXTINF:-1 tvg-id="Boomerang.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/149930b6d8ee08a6.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F35%2FBoomerang_2014_logo.svg%2F960px-Boomerang_2014_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fbmrn.png",BOOMERANG HD
 https://sxcce.dpdns.org/live/31958.m3u8
-#EXTINF:-1 tvg-id="Cartoon.Network.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/arkidss/cn.png",CARTOON NETWORK EAST HD
+#EXTINF:-1 tvg-id="Cartoon.Network.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/arkidss/cn.png",CARTOON NETWORK EAST HD
 https://sxcce.dpdns.org/live/31964.m3u8
-#EXTINF:-1 tvg-id="Cartoon.Network.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/arkidss/cn.png",CARTOON NETWORK WEST HD
+#EXTINF:-1 tvg-id="Cartoon.Network.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/arkidss/cn.png",CARTOON NETWORK WEST HD
 https://sxcce.dpdns.org/live/935274.m3u8
-#EXTINF:-1 tvg-id="Disney.Channel.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/e26af893483df7be.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Fff%2F2024_Disney_Channel_text_logo.svg%2F960px-2024_Disney_Channel_text_logo.svg.png&f=https%3A%2F%2Flo1.in%2Ffwc%2Fosndisney.png",DISNEY CHANNEL HD (WEST)
+#EXTINF:-1 tvg-id="Disney.Channel.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/e26af893483df7be.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Fff%2F2024_Disney_Channel_text_logo.svg%2F960px-2024_Disney_Channel_text_logo.svg.png&f=https%3A%2F%2Flo1.in%2Ffwc%2Fosndisney.png",DISNEY CHANNEL HD (WEST)
 https://sxcce.dpdns.org/live/31955.m3u8
-#EXTINF:-1 tvg-id="Disney.Channel.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/e26af893483df7be.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Fff%2F2024_Disney_Channel_text_logo.svg%2F960px-2024_Disney_Channel_text_logo.svg.png&f=https%3A%2F%2Flo1.in%2Ffwc%2Fosndisney.png",DISNEY CHANNEL HD (EAST)
+#EXTINF:-1 tvg-id="Disney.Channel.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/e26af893483df7be.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Fff%2F2024_Disney_Channel_text_logo.svg%2F960px-2024_Disney_Channel_text_logo.svg.png&f=https%3A%2F%2Flo1.in%2Ffwc%2Fosndisney.png",DISNEY CHANNEL HD (EAST)
 https://sxcce.dpdns.org/live/31962.m3u8
-#EXTINF:-1 tvg-id="Disney.Junior.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/7b919f2bd3f6b9ff.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fe3%2F2024_Disney_Jr._Logo.svg%2F960px-2024_Disney_Jr._Logo.svg.png&f=https%3A%2F%2Flo1.in%2Ffwc%2Fdisneyju.png",DISNEY JUNIOR (EAST) HD
+#EXTINF:-1 tvg-id="Disney.Junior.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/7b919f2bd3f6b9ff.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fe3%2F2024_Disney_Jr._Logo.svg%2F960px-2024_Disney_Jr._Logo.svg.png&f=https%3A%2F%2Flo1.in%2Ffwc%2Fdisneyju.png",DISNEY JUNIOR (EAST) HD
 https://sxcce.dpdns.org/live/31956.m3u8
-#EXTINF:-1 tvg-id="Disney.Junior.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/7b919f2bd3f6b9ff.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fe3%2F2024_Disney_Jr._Logo.svg%2F960px-2024_Disney_Jr._Logo.svg.png&f=https%3A%2F%2Flo1.in%2Ffwc%2Fdisneyju.png",DISNEY JUNIOR HD (WEST)
+#EXTINF:-1 tvg-id="Disney.Junior.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/7b919f2bd3f6b9ff.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fe3%2F2024_Disney_Jr._Logo.svg%2F960px-2024_Disney_Jr._Logo.svg.png&f=https%3A%2F%2Flo1.in%2Ffwc%2Fdisneyju.png",DISNEY JUNIOR HD (WEST)
 https://sxcce.dpdns.org/live/31963.m3u8
-#EXTINF:-1 tvg-id="Disney.XD.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/ccc8acffbd9638cb.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fa8%2F2015_Disney_XD_logo.svg%2F960px-2015_Disney_XD_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fdisxx.png",DISNEY XD (EAST) HD
+#EXTINF:-1 tvg-id="Disney.XD.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/ccc8acffbd9638cb.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fa8%2F2015_Disney_XD_logo.svg%2F960px-2015_Disney_XD_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fdisxx.png",DISNEY XD (EAST) HD
 https://sxcce.dpdns.org/live/31957.m3u8
-#EXTINF:-1 tvg-id="Disney.XD.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/disxx.png",DISNEY XD WEST HD
+#EXTINF:-1 tvg-id="Disney.XD.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/disxx.png",DISNEY XD WEST HD
 https://sxcce.dpdns.org/live/31960.m3u8
-#EXTINF:-1 tvg-id="DUCKTV.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/dukt.png",DUCKTV FHD
+#EXTINF:-1 tvg-id="DUCKTV.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/dukt.png",DUCKTV FHD
 https://sxcce.dpdns.org/live/31959.m3u8
-#EXTINF:-1 tvg-id="PBS.KIDS.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/797365583698d0e0.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fe3%2FPBS_Kids_logo_%25282022%2529.svg%2F960px-PBS_Kids_logo_%25282022%2529.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fpbk.png",PBS KIDS HD
+#EXTINF:-1 tvg-id="PBS.KIDS.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/797365583698d0e0.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fe3%2FPBS_Kids_logo_%25282022%2529.svg%2F960px-PBS_Kids_logo_%25282022%2529.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fpbk.png",PBS KIDS HD
 https://sxcce.dpdns.org/live/31951.m3u8
-#EXTINF:-1 tvg-id="BET.Her.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/oafsrlo.png",BET HER (EAST)
+#EXTINF:-1 tvg-id="BET.Her.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/oafsrlo.png",BET HER (EAST)
 https://sxcce.dpdns.org/live/32205.m3u8
-#EXTINF:-1 tvg-id="BET.Jams.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/74bbec2ac0f5e9ab.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fthumb%2Fc%2Fc9%2FBET_Jams_2021.png%2F960px-BET_Jams_2021.png&f=https%3A%2F%2Flo1.in%2Fus%2Fbett.png",BET JAMS HD
+#EXTINF:-1 tvg-id="BET.Jams.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/74bbec2ac0f5e9ab.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fthumb%2Fc%2Fc9%2FBET_Jams_2021.png%2F960px-BET_Jams_2021.png&f=https%3A%2F%2Flo1.in%2Fus%2Fbett.png",BET JAMS HD
 https://sxcce.dpdns.org/live/32052.m3u8
-#EXTINF:-1 tvg-id="BET.Soul.us2" group-title="Live US (Extra)" tvg-logo="https://i.ibb.co/qLvWp3WV/IMG-2759.png",BET SOUL HD
+#EXTINF:-1 tvg-id="BET.Soul.us2" group-title="Cable TV" tvg-logo="https://i.ibb.co/qLvWp3WV/IMG-2759.png",BET SOUL HD
 https://sxcce.dpdns.org/live/32206.m3u8
-#EXTINF:-1 tvg-id="MTV.Classic.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/af7b811b6dec39d8.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F10%2FMTV_Classic_US.svg%2F960px-MTV_Classic_US.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fmtvc.png",MTV CLASSIC HD
+#EXTINF:-1 tvg-id="MTV.Classic.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/af7b811b6dec39d8.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F10%2FMTV_Classic_US.svg%2F960px-MTV_Classic_US.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fmtvc.png",MTV CLASSIC HD
 https://sxcce.dpdns.org/live/32053.m3u8
-#EXTINF:-1 tvg-id="MTVLIVE.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/3UByLqb.png",MTV LIVE HD
+#EXTINF:-1 tvg-id="MTVLIVE.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/3UByLqb.png",MTV LIVE HD
 https://sxcce.dpdns.org/live/32050.m3u8
-#EXTINF:-1 tvg-id="mtv-U.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/mtv.png",MTV U HD
+#EXTINF:-1 tvg-id="mtv-U.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/mtv.png",MTV U HD
 https://sxcce.dpdns.org/live/32049.m3u8
-#EXTINF:-1 tvg-id="Nick.Music.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/d60b28993a7d042b.png?u=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F30%2FNickMusic_Logo_%25282023%2529.png%2F960px-NickMusic_Logo_%25282023%2529.png&f=https%3A%2F%2Flo1.in%2Fus%2Fnk.png",NICK MUSIC HD
+#EXTINF:-1 tvg-id="Nick.Music.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/d60b28993a7d042b.png?u=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F30%2FNickMusic_Logo_%25282023%2529.png%2F960px-NickMusic_Logo_%25282023%2529.png&f=https%3A%2F%2Flo1.in%2Fus%2Fnk.png",NICK MUSIC HD
 https://sxcce.dpdns.org/live/32051.m3u8
-#EXTINF:-1 tvg-id="Vevo.Pop.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/dZHktKR.png",VEVO POP FHD
+#EXTINF:-1 tvg-id="Vevo.Pop.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/dZHktKR.png",VEVO POP FHD
 https://sxcce.dpdns.org/live/18859.m3u8
-#EXTINF:-1 tvg-id="Vevo.Hip-Hop.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/Lbc9cYw.png",VEVO HIP-HOP FHD
+#EXTINF:-1 tvg-id="Vevo.Hip-Hop.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/Lbc9cYw.png",VEVO HIP-HOP FHD
 https://sxcce.dpdns.org/live/18863.m3u8
-#EXTINF:-1 tvg-id="Vevo.70s.us2" group-title="Live US (Extra)" tvg-logo="https://images.pluto.tv/channels/5f32f26bcd8aea00071240e5/featuredImage.jpg",VEVO 70S FHD
+#EXTINF:-1 tvg-id="Vevo.70s.us2" group-title="Cable TV" tvg-logo="https://images.pluto.tv/channels/5f32f26bcd8aea00071240e5/featuredImage.jpg",VEVO 70S FHD
 https://sxcce.dpdns.org/live/18868.m3u8
-#EXTINF:-1 tvg-id="Vevo.80s.us2" group-title="Live US (Extra)" tvg-logo="https://images.pluto.tv/channels/5fd7b8bf927e090007685853/featuredImage.jpg",VEVO 80S FHD
+#EXTINF:-1 tvg-id="Vevo.80s.us2" group-title="Cable TV" tvg-logo="https://images.pluto.tv/channels/5fd7b8bf927e090007685853/featuredImage.jpg",VEVO 80S FHD
 https://sxcce.dpdns.org/live/18871.m3u8
-#EXTINF:-1 tvg-id="Vevo.Country.us2" group-title="Live US (Extra)" tvg-logo="https://images.pluto.tv/channels/5da0d75e84830900098a1ea0/featuredImage.jpg",VEVO COUNTRY FHD
+#EXTINF:-1 tvg-id="Vevo.Country.us2" group-title="Cable TV" tvg-logo="https://images.pluto.tv/channels/5da0d75e84830900098a1ea0/featuredImage.jpg",VEVO COUNTRY FHD
 https://sxcce.dpdns.org/live/18874.m3u8
-#EXTINF:-1 tvg-id="FOX.SOUL.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/YIamDGn.png",FOX SOUL
+#EXTINF:-1 tvg-id="FOX.SOUL.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/YIamDGn.png",FOX SOUL
 https://sxcce.dpdns.org/live/134035.m3u8
-#EXTINF:-1 tvg-id="ESPN2.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/00tsvjE.png",ESPN 2 HD
+#EXTINF:-1 tvg-id="ESPN2.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/00tsvjE.png",ESPN 2 HD
 https://sxcce.dpdns.org/live/32164.m3u8
-#EXTINF:-1 tvg-id="ESPN2.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/00tsvjE.png",ESPN 2 4K
+#EXTINF:-1 tvg-id="ESPN2.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/00tsvjE.png",ESPN 2 4K
 https://sxcce.dpdns.org/live/1502512.m3u8
-#EXTINF:-1 tvg-id="ESPN.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/6d1b915768da0c7a.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F2f%2FESPN_wordmark.svg%2F960px-ESPN_wordmark.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2FESPN.png",ESPN 4K
+#EXTINF:-1 tvg-id="ESPN.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/6d1b915768da0c7a.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F2f%2FESPN_wordmark.svg%2F960px-ESPN_wordmark.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2FESPN.png",ESPN 4K
 https://sxcce.dpdns.org/live/1486335.m3u8
-#EXTINF:-1 tvg-id="ESPNU.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/HiBrysh.png",ESPN U HD
+#EXTINF:-1 tvg-id="ESPNU.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/HiBrysh.png",ESPN U HD
 https://sxcce.dpdns.org/live/32138.m3u8
-#EXTINF:-1 tvg-id="ESPN8.The.Ocho.us2" group-title="Live US (Extra)" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png",ESPN8 THE OCHO
+#EXTINF:-1 tvg-id="ESPN8.The.Ocho.us2" group-title="Cable TV" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png",ESPN8 THE OCHO
 https://sxcce.dpdns.org/live/1232455.m3u8
-#EXTINF:-1 tvg-id="NBC.Sports.4K.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/EzNf2Yx.png",NBC SPORTS FHD
+#EXTINF:-1 tvg-id="NBC.Sports.4K.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/EzNf2Yx.png",NBC SPORTS FHD
 https://sxcce.dpdns.org/live/18849.m3u8
-#EXTINF:-1 tvg-id="NBC.Sports.Bay.Area.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/MTgUVKx.png",NBC SPORTS BAY AREA HD
+#EXTINF:-1 tvg-id="NBC.Sports.Bay.Area.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/MTgUVKx.png",NBC SPORTS BAY AREA HD
 https://sxcce.dpdns.org/live/32160.m3u8
-#EXTINF:-1 tvg-id="NBC.Sports.Bay.Area.Plus.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/AbjaryJ.png",NBC SPORTS BAY AREA PLUS HD
+#EXTINF:-1 tvg-id="NBC.Sports.Bay.Area.Plus.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/AbjaryJ.png",NBC SPORTS BAY AREA PLUS HD
 https://sxcce.dpdns.org/live/32156.m3u8
-#EXTINF:-1 tvg-id="NBC.Sports.Boston.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/ebfc220c7d8d69aa.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F93%2FNBC_Sports_Boston.png%2F960px-NBC_Sports_Boston.png&f=https%3A%2F%2Flo1.in%2Fus%2Fnbcsp.png",NBC SPORTS BOSTON FHD
+#EXTINF:-1 tvg-id="NBC.Sports.Boston.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/ebfc220c7d8d69aa.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F93%2FNBC_Sports_Boston.png%2F960px-NBC_Sports_Boston.png&f=https%3A%2F%2Flo1.in%2Fus%2Fnbcsp.png",NBC SPORTS BOSTON FHD
 https://sxcce.dpdns.org/live/32525.m3u8
-#EXTINF:-1 tvg-id="NBC.Sports.California.SAT.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/e71b2ec00a220f56.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F75%2FNBC_Sports_California.png%2F960px-NBC_Sports_California.png&f=https%3A%2F%2Flo1.in%2Fus%2Fnbcsp.png",NBC SPORTS CALIFORNIA FHD
+#EXTINF:-1 tvg-id="NBC.Sports.California.SAT.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/e71b2ec00a220f56.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F75%2FNBC_Sports_California.png%2F960px-NBC_Sports_California.png&f=https%3A%2F%2Flo1.in%2Fus%2Fnbcsp.png",NBC SPORTS CALIFORNIA FHD
 https://sxcce.dpdns.org/live/32159.m3u8
-#EXTINF:-1 tvg-id="NBC.Sports.California.Plus.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/nbcsp.png",NBC SPORTS CALIFORNIA PLUS
+#EXTINF:-1 tvg-id="NBC.Sports.California.Plus.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/nbcsp.png",NBC SPORTS CALIFORNIA PLUS
 https://sxcce.dpdns.org/live/32244.m3u8
-#EXTINF:-1 tvg-id="NBC.Sports.Philadelphia.Plus.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/M4khZJP.png",NBC SPORTS PHILADELPHIA PLUS
+#EXTINF:-1 tvg-id="NBC.Sports.Philadelphia.Plus.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/M4khZJP.png",NBC SPORTS PHILADELPHIA PLUS
 https://sxcce.dpdns.org/live/1318561.m3u8
-#EXTINF:-1 tvg-id="Fox.Sports.4K.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/6afbfff07ba74f44.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F0%2F0c%2FFOX_Sports_logo.svg%2F960px-FOX_Sports_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Ffox33.png",FOX SPORTS FHD
+#EXTINF:-1 tvg-id="Fox.Sports.4K.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/6afbfff07ba74f44.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F0%2F0c%2FFOX_Sports_logo.svg%2F960px-FOX_Sports_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Ffox33.png",FOX SPORTS FHD
 https://sxcce.dpdns.org/live/18893.m3u8
-#EXTINF:-1 tvg-id="Fox.Soccer.Plus.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/gR7u8DM.png",FOX SOCCER PLUS HD
+#EXTINF:-1 tvg-id="Fox.Soccer.Plus.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/gR7u8DM.png",FOX SOCCER PLUS HD
 https://sxcce.dpdns.org/live/35454.m3u8
-#EXTINF:-1 tvg-id="Fox.Deportes.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/068955ffeeb6ae9a.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F3b%2FFOX_Deportes_logo.png%2F960px-FOX_Deportes_logo.png&f=https%3A%2F%2Flo1.in%2Fus%2Ffoxessp0.png",FOX DEPORTES
+#EXTINF:-1 tvg-id="Fox.Deportes.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/068955ffeeb6ae9a.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F3b%2FFOX_Deportes_logo.png%2F960px-FOX_Deportes_logo.png&f=https%3A%2F%2Flo1.in%2Fus%2Ffoxessp0.png",FOX DEPORTES
 https://sxcce.dpdns.org/live/32101.m3u8
-#EXTINF:-1 tvg-id="NFL.Network.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/2818190a92879b31.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fthumb%2F8%2F8f%2FNFL_Network_logo.svg%2F960px-NFL_Network_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fnflr.png",NFL NETWORK.
+#EXTINF:-1 tvg-id="NFL.Network.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/2818190a92879b31.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fthumb%2F8%2F8f%2FNFL_Network_logo.svg%2F960px-NFL_Network_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fnflr.png",NFL NETWORK.
 https://sxcce.dpdns.org/live/150755.m3u8
-#EXTINF:-1 tvg-id="NFL.RedZone.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/5lPqQj5.png",NFL REDZONE HD
+#EXTINF:-1 tvg-id="NFL.RedZone.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/5lPqQj5.png",NFL REDZONE HD
 https://sxcce.dpdns.org/live/4994.m3u8
-#EXTINF:-1 tvg-id="NBA.TV.HD.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/4e1aa6e1538fbe84.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fthumb%2Fd%2Fd2%2FNBA_TV.svg%2F960px-NBA_TV.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fnba.png",NBA TV  FHD
+#EXTINF:-1 tvg-id="NBA.TV.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/4e1aa6e1538fbe84.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fthumb%2Fd%2Fd2%2FNBA_TV.svg%2F960px-NBA_TV.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fnba.png",NBA TV  FHD
 https://sxcce.dpdns.org/live/97566.m3u8
-#EXTINF:-1 tvg-id="FloRacing.24/7.us2" group-title="Live US (Extra)" tvg-logo="https://a.jsrdn.com/hls/22883/floracing-247/logo_20231219_225054_24.png",FLO RACING 24/7
+#EXTINF:-1 tvg-id="FloRacing.24/7.us2" group-title="Cable TV" tvg-logo="https://a.jsrdn.com/hls/22883/floracing-247/logo_20231219_225054_24.png",FLO RACING 24/7
 https://sxcce.dpdns.org/live/1274614.m3u8
-#EXTINF:-1 tvg-id="3ABN.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/3abn.png",3ABN HD
+#EXTINF:-1 tvg-id="3ABN.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/3abn.png",3ABN HD
 https://sxcce.dpdns.org/live/133881.m3u8
-#EXTINF:-1 tvg-id="AccuWeather.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/flg.png",ACCU WEATHER
+#EXTINF:-1 tvg-id="AccuWeather.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/flg.png",ACCU WEATHER
 https://sxcce.dpdns.org/live/18654.m3u8
-#EXTINF:-1 tvg-id="America’s.Test.Kitchen.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/prMkTsZ.png",AMERICA'S TEST KITCHEN FHD
+#EXTINF:-1 tvg-id="America’s.Test.Kitchen.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/prMkTsZ.png",AMERICA'S TEST KITCHEN FHD
 https://sxcce.dpdns.org/live/18758.m3u8
-#EXTINF:-1 tvg-id="Curiosity.NOW.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/gJ9eMaG.png",CURIOSITY NOW FHD
+#EXTINF:-1 tvg-id="Curiosity.NOW.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/gJ9eMaG.png",CURIOSITY NOW FHD
 https://sxcce.dpdns.org/live/1338204.m3u8
-#EXTINF:-1 tvg-id="Curiosity.Channel.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/K0kZMYo.png",CURIOSITY CHANNEL HD
+#EXTINF:-1 tvg-id="Curiosity.Channel.HD.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/K0kZMYo.png",CURIOSITY CHANNEL HD
 https://sxcce.dpdns.org/live/1361415.m3u8
-#EXTINF:-1 tvg-id="DangerTV.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/4aTk45R.png",DANGER TV FHD
+#EXTINF:-1 tvg-id="DangerTV.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/4aTk45R.png",DANGER TV FHD
 https://sxcce.dpdns.org/live/1338203.m3u8
-#EXTINF:-1 tvg-id="DraftKings.Network.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/SFYhgrt.png",DRAFTKINGS NETWORK FHD
+#EXTINF:-1 tvg-id="DraftKings.Network.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/SFYhgrt.png",DRAFTKINGS NETWORK FHD
 https://sxcce.dpdns.org/live/1338199.m3u8
-#EXTINF:-1 tvg-id="Fight.Network.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/vlKPZHR.png",FIGHT NETWORK
+#EXTINF:-1 tvg-id="Fight.Network.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/vlKPZHR.png",FIGHT NETWORK
 https://sxcce.dpdns.org/live/134028.m3u8
-#EXTINF:-1 tvg-id="Great.American.Adventures.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/flg.png",GREAT AMERICAN ADVENTURES FHD
+#EXTINF:-1 tvg-id="Great.American.Adventures.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/flg.png",GREAT AMERICAN ADVENTURES FHD
 https://sxcce.dpdns.org/live/18753.m3u8
-#EXTINF:-1 tvg-id="Impact.Network.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/57NH9sS.png",IMPACT NETWORK
+#EXTINF:-1 tvg-id="Impact.Network.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/57NH9sS.png",IMPACT NETWORK
 https://sxcce.dpdns.org/live/1260115.m3u8
-#EXTINF:-1 tvg-id="Pure.Flix.TV.us2" group-title="Live US (Extra)" tvg-logo="https://www.tablotv.com/wp-content/uploads/2025/05/PureFlixTV_black.png",PUREFLIX TV FHD
+#EXTINF:-1 tvg-id="Pure.Flix.TV.us2" group-title="Cable TV" tvg-logo="https://www.tablotv.com/wp-content/uploads/2025/05/PureFlixTV_black.png",PUREFLIX TV FHD
 https://sxcce.dpdns.org/live/18782.m3u8
-#EXTINF:-1 tvg-id="Scripps.News.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/W0Jvi5o.png",SCRIPPS NEWS FHD
+#EXTINF:-1 tvg-id="Scripps.News.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/W0Jvi5o.png",SCRIPPS NEWS FHD
 https://sxcce.dpdns.org/live/18652.m3u8
-#EXTINF:-1 tvg-id="Shop.LC.us2" group-title="Live US (Extra)" tvg-logo="https://i.imgur.com/xMVkLT6.png",SHOP LC
+#EXTINF:-1 tvg-id="Shop.LC.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/xMVkLT6.png",SHOP LC
 https://sxcce.dpdns.org/live/134026.m3u8
-#EXTINF:-1 tvg-id="Tastemade.Home.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/flg.png",TASTEMADE HOME FHD
+#EXTINF:-1 tvg-id="Tastemade.Home.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/flg.png",TASTEMADE HOME FHD
 https://sxcce.dpdns.org/live/18768.m3u8
-#EXTINF:-1 tvg-id="Univision.Network.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/unic.png",UNIVISION NETWORK HD
+#EXTINF:-1 tvg-id="Univision.Network.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/unic.png",UNIVISION NETWORK HD
 https://sxcce.dpdns.org/live/32011.m3u8
-#EXTINF:-1 tvg-id="UniMas.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/aa3d5c9649ff93c8.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F34%2FLogo_UniM%25C3%25A1s_2021.svg%2F960px-Logo_UniM%25C3%25A1s_2021.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Funim.png",UNIMAS HD
+#EXTINF:-1 tvg-id="UniMas.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/aa3d5c9649ff93c8.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F34%2FLogo_UniM%25C3%25A1s_2021.svg%2F960px-Logo_UniM%25C3%25A1s_2021.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Funim.png",UNIMAS HD
 https://sxcce.dpdns.org/live/32010.m3u8
-#EXTINF:-1 tvg-id="HBO.Latino.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.ibb.co/6RHKfzKJ/IMG-2672.png",HBO LATINO (EAST)
+#EXTINF:-1 tvg-id="HBO.Latino.HD.us2" group-title="Cable TV" tvg-logo="https://i.ibb.co/6RHKfzKJ/IMG-2672.png",HBO LATINO (EAST)
 https://sxcce.dpdns.org/live/32027.m3u8
-#EXTINF:-1 tvg-id="HBO.Latino.HD.us2" group-title="Live US (Extra)" tvg-logo="https://i.ibb.co/6RHKfzKJ/IMG-2672.png",HBO LATINO (WEST)
+#EXTINF:-1 tvg-id="HBO.Latino.HD.us2" group-title="Cable TV" tvg-logo="https://i.ibb.co/6RHKfzKJ/IMG-2672.png",HBO LATINO (WEST)
 https://sxcce.dpdns.org/live/32028.m3u8
-#EXTINF:-1 tvg-id="Me.TV.Network.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/mtw.png",METV NETWORK
+#EXTINF:-1 tvg-id="Me.TV.Network.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/mtw.png",METV NETWORK
 https://sxcce.dpdns.org/live/21719.m3u8
-#EXTINF:-1 tvg-id="MeTV.Toons.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/f7338cacf8905182.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F2b%2FMeTV_Toons.png%2F250px-MeTV_Toons.png&f=https%3A%2F%2Flo1.in%2Fus%2Fmtw.png",METV TOONS HD
+#EXTINF:-1 tvg-id="MeTV.Toons.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/f7338cacf8905182.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F2b%2FMeTV_Toons.png%2F250px-MeTV_Toons.png&f=https%3A%2F%2Flo1.in%2Fus%2Fmtw.png",METV TOONS HD
 https://sxcce.dpdns.org/live/12742.m3u8
-#EXTINF:-1 tvg-id="Me.TV.Network.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/mtw.png",METV NETWORK (EAST)
+#EXTINF:-1 tvg-id="Me.TV.Network.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/mtw.png",METV NETWORK (EAST)
 https://sxcce.dpdns.org/live/21724.m3u8
-#EXTINF:-1 tvg-id="ION.Mystery.us2" group-title="Live US (Extra)" tvg-logo="https://sxcce.dpdns.org/logo/c33efdad99323c87.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ffb%2FION_Mystery_logo.svg%2F960px-ION_Mystery_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fflg.png",ION MYSTERY
+#EXTINF:-1 tvg-id="ION.Mystery.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/c33efdad99323c87.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ffb%2FION_Mystery_logo.svg%2F960px-ION_Mystery_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fflg.png",ION MYSTERY
 https://sxcce.dpdns.org/live/1172.m3u8
-#EXTINF:-1 tvg-id="Spectrum.SportsNet.LA.Dodgers.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/spsrr.png",SPECTRUM SPORTSNET LA DODGERS
+#EXTINF:-1 tvg-id="Spectrum.SportsNet.LA.Dodgers.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/spsrr.png",SPECTRUM SPORTSNET LA DODGERS
 https://sxcce.dpdns.org/live/81840.m3u8
-#EXTINF:-1 tvg-id="Spectrum.SportsNet.Lakers.HD.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/spsrr.png",SPECTRUM SPORTSNET LAKERS
+#EXTINF:-1 tvg-id="Spectrum.SportsNet.Lakers.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/spsrr.png",SPECTRUM SPORTSNET LAKERS
 https://sxcce.dpdns.org/live/81841.m3u8
-#EXTINF:-1 tvg-id="Spectrum.News.1.(Kentucky).Covington.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/spsrr.png",SPECTRUM NEWS 1 - (KENTUCKY) - COVINGTON
+#EXTINF:-1 tvg-id="Spectrum.News.1.(Kentucky).Covington.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/spsrr.png",SPECTRUM NEWS 1 - (KENTUCKY) - COVINGTON
 https://sxcce.dpdns.org/live/926213.m3u8
-#EXTINF:-1 tvg-id="Spectrum.News.1.-.(Kentucky).-.Evansville.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/spsrr.png",SPECTRUM NEWS 1 - (KENTUCKY) - EVANSVILLE
+#EXTINF:-1 tvg-id="Spectrum.News.1.-.(Kentucky).-.Evansville.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/spsrr.png",SPECTRUM NEWS 1 - (KENTUCKY) - EVANSVILLE
 https://sxcce.dpdns.org/live/926214.m3u8
-#EXTINF:-1 tvg-id="Spectrum.News.1.-.(Kentucky).Lexington.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/spsrr.png",SPECTRUM NEWS 1 - (KENTUCKY) LEXINGTON
+#EXTINF:-1 tvg-id="Spectrum.News.1.-.(Kentucky).Lexington.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/spsrr.png",SPECTRUM NEWS 1 - (KENTUCKY) LEXINGTON
 https://sxcce.dpdns.org/live/926215.m3u8
-#EXTINF:-1 tvg-id="Spectrum.News.1.-.(Kentucky).Louisville.us2" group-title="Live US (Extra)" tvg-logo="https://lo1.in/us/spsrr.png",SPECTRUM NEWS 1 - (KENTUCKY) LOUISVILLE
+#EXTINF:-1 tvg-id="Spectrum.News.1.-.(Kentucky).Louisville.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/spsrr.png",SPECTRUM NEWS 1 - (KENTUCKY) LOUISVILLE
 https://sxcce.dpdns.org/live/926216.m3u8
