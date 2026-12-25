@@ -39,6 +39,8 @@ EXTRA_US_URL = "https://sxcce.dpdns.org/playlist.m3u"
 EXTRA_US_EPG_URL = "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz"
 EXTRA_US_GROUP = "Cable TV"
 EXTRA_US_PREFIX = re.compile(r"^\s*USA?\s*\|\s*", re.I)
+CABLE2_FILE = "cable2.m3u8"
+CABLE2_GROUP = "Cable 2"
 BLOCK = 400        # each group gets its own range of 400 numbers (e.g. 100-499)
 FIRST_BLOCK = 100  # 1-99 are kept for Favorites
 
@@ -429,6 +431,7 @@ def main():
         favorites.append((line, rest))
 
     extra_us = []
+    cable2 = []
     extra_channels = {}
     extra_progs = collections.defaultdict(list)
     matched_ids = set()
@@ -483,6 +486,29 @@ def main():
             extra_us.append((new_line, rest))
             stats["extra us matched"] += 1
 
+        if os.path.exists(CABLE2_FILE):
+            with open(CABLE2_FILE, encoding="utf-8", errors="ignore") as f:
+                cable2_items = parse_m3u(f.read())
+            for line, rest in cable2_items:
+                n = name(line)
+                stream_url = next((u.strip() for u in rest if u.strip() and not u.startswith("#")), "")
+                if not stream_url or stream_url in seen_urls:
+                    stats["cable 2 skipped"] += 1
+                    continue
+                matched_id = epg_by_name.get(norm_epg(n))
+                if not matched_id:
+                    stats["cable 2 dropped (no guide)"] += 1
+                    continue
+                seen_urls.add(stream_url)
+                matched_ids.add(matched_id)
+                logo = attr(line, "tvg-logo")
+                new_line = f'#EXTINF:-1 tvg-id="{matched_id}" group-title="{CABLE2_GROUP}"'
+                if logo:
+                    new_line += f' tvg-logo="{logo}"'
+                new_line += f",{n}"
+                cable2.append((new_line, rest))
+                stats["cable 2 matched"] += 1
+
         for cid in matched_ids:
             if cid in epg_chan_el:
                 extra_channels[cid] = epg_chan_el[cid]
@@ -493,7 +519,7 @@ def main():
 
     with open("playlist.m3u", "w", encoding="utf-8") as f:
         f.write(f'#EXTM3U url-tvg="{EPG_URL}"\n')
-        for line, rest in favorites + keep + extra_us:
+        for line, rest in favorites + keep + extra_us + cable2:
             f.write(line + "\n" + "\n".join(rest) + "\n")
 
     # Yesterday's guide (from the last run). Some channels' new listings only start later
@@ -574,7 +600,7 @@ def main():
     with gzip.open("epg.xml.gz", "wb") as f:
         f.write(data)
 
-    print(f"{len(keep) + len(extra_us)} channels, {showing} showing what's on right now, "
+    print(f"{len(keep) + len(extra_us) + len(cable2)} channels, {showing} showing what's on right now, "
           f"{len(programmes)} listings, {len(favorites)} favorites")
     print(dict(stats))
     if missing:
