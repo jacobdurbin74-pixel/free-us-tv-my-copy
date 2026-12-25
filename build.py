@@ -218,6 +218,28 @@ def norm_epg(n):
     return re.sub(r"[^a-z0-9]", "", n)
 
 
+def cable_rank(n):
+    """Score a Cable TV channel to prefer East over West, and higher quality (4K > FHD > HD > SD)."""
+    low = n.lower()
+    if re.search(r"\beast\b", low):
+        region = 2
+    elif re.search(r"\bwest\b", low):
+        region = 0
+    else:
+        region = 1
+    if re.search(r"\b(?:4k|uhd)\b", low):
+        quality = 4
+    elif re.search(r"\bfhd\b", low):
+        quality = 3
+    elif re.search(r"\bhd\b", low):
+        quality = 2
+    elif re.search(r"\bsd\b", low):
+        quality = 0
+    else:
+        quality = 1
+    return (region, quality)
+
+
 def when(s):
     """Turn a guide time like '20261130234509 +0000' into a date and time."""
     s = s.strip()
@@ -459,6 +481,7 @@ def main():
             if cid:
                 epg_progs[cid].append(p)
 
+        extra_best = {}
         extra_items = parse_m3u(fetch(EXTRA_US_URL).decode("utf-8", "ignore"))
         for line, rest in extra_items:
             n = name(line)
@@ -474,14 +497,22 @@ def main():
                 stats["extra us dropped (no guide)"] += 1
                 continue
             seen_urls.add(stream_url)
+            rank = cable_rank(clean_name)
+            prev = extra_best.get(matched_id)
+            if prev is not None:
+                stats["extra us duplicates removed"] += 1
+                if rank <= prev[0]:
+                    continue
             matched_ids.add(matched_id)
             logo = attr(line, "tvg-logo")
             new_line = f'#EXTINF:-1 tvg-id="{matched_id}" group-title="{EXTRA_US_GROUP}"'
             if logo:
                 new_line += f' tvg-logo="{logo}"'
             new_line += f",{clean_name}"
-            extra_us.append((new_line, rest))
-            stats["extra us matched"] += 1
+            extra_best[matched_id] = (rank, new_line, rest)
+
+        extra_us = [(new_line, rest) for _, new_line, rest in extra_best.values()]
+        stats["extra us matched"] = len(extra_us)
 
         for cid in matched_ids:
             if cid in epg_chan_el:
