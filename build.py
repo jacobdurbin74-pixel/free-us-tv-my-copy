@@ -35,6 +35,9 @@ EPG_URL = f"https://raw.githubusercontent.com/{repo}/main/epg.xml.gz"
 FAVORITES_FILE = "favorites.txt"
 NUMBERS_FILE = "channel_numbers.json"
 FAVORITES_GROUP = "★ Favorites"
+EXTRA_US_URL = "https://sxcce.dpdns.org/playlist.m3u"
+EXTRA_US_GROUP = "Live US (Extra)"
+EXTRA_US_PREFIX = re.compile(r"^\s*USA?\s*\|\s*", re.I)
 BLOCK = 400        # each group gets its own range of 400 numbers (e.g. 100-499)
 FIRST_BLOCK = 100  # 1-99 are kept for Favorites
 
@@ -417,9 +420,33 @@ def main():
         line = set_attr(line, "tvg-chno", number)
         favorites.append((line, rest))
 
+    extra_us = []
+    seen_urls = {u.strip() for _, rest in keep for u in rest if u.strip() and not u.startswith("#")}
+    try:
+        extra_items = parse_m3u(fetch(EXTRA_US_URL).decode("utf-8", "ignore"))
+        for line, rest in extra_items:
+            n = name(line)
+            if not EXTRA_US_PREFIX.match(n):
+                continue
+            stream_url = next((u.strip() for u in rest if u.strip() and not u.startswith("#")), "")
+            if not stream_url or stream_url in seen_urls:
+                stats["extra us skipped"] += 1
+                continue
+            seen_urls.add(stream_url)
+            clean_name = EXTRA_US_PREFIX.sub("", n).strip()
+            logo = attr(line, "tvg-logo")
+            new_line = f'#EXTINF:-1 group-title="{EXTRA_US_GROUP}"'
+            if logo:
+                new_line += f' tvg-logo="{logo}"'
+            new_line += f",{clean_name}"
+            extra_us.append((new_line, rest))
+            stats["extra us kept"] += 1
+    except Exception as e:
+        print(f"Warning: failed to fetch extra US playlist ({EXTRA_US_URL}): {e}")
+
     with open("playlist.m3u", "w", encoding="utf-8") as f:
         f.write(f'#EXTM3U url-tvg="{EPG_URL}"\n')
-        for line, rest in favorites + keep:
+        for line, rest in favorites + keep + extra_us:
             f.write(line + "\n" + "\n".join(rest) + "\n")
 
     # Yesterday's guide (from the last run). Some channels' new listings only start later
@@ -490,7 +517,7 @@ def main():
     with gzip.open("epg.xml.gz", "wb") as f:
         f.write(data)
 
-    print(f"{len(keep)} channels, {showing} showing what's on right now, "
+    print(f"{len(keep) + len(extra_us)} channels, {showing} showing what's on right now, "
           f"{len(programmes)} listings, {len(favorites)} favorites")
     print(dict(stats))
     if missing:
