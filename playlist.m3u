@@ -2731,7 +2731,7 @@ https://sxcce.dpdns.org/live/18619.m3u8
 https://sxcce.dpdns.org/live/32083.m3u8
 #EXTINF:-1 tvg-id="VH1.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/usa/vh1.png",VH1 West
 https://sxcce.dpdns.org/live/1272015.m3u8
-#EXTINF:-1 tvg-id="Vice.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/vice0.png",VICE HD
+#EXTINF:-1 tvg-id="Vice.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/vice0.png",VICE HD
 https://sxcce.dpdns.org/live/31906.m3u8
 #EXTINF:-1 tvg-id="Victory.Channel.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/JvH5EdV.png",VICTORY CHANNEL
 https://sxcce.dpdns.org/live/935290.m3u8
@@ -2773,9 +2773,9 @@ https://sxcce.dpdns.org/live/32198.m3u8
 https://sxcce.dpdns.org/live/31175.m3u8
 #EXTINF:-1 tvg-id="CINEVAULT.Westerns.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/K1W137J.png",CINEVAULT WESTERNS FHD
 https://sxcce.dpdns.org/live/18744.m3u8
-#EXTINF:-1 tvg-id="AMC.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/06ea2471e1a40eef.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F34%2FAMC_logo_2019.svg%2F960px-AMC_logo_2019.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Famc.png",AMC HD
+#EXTINF:-1 tvg-id="AMC+.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/06ea2471e1a40eef.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F34%2FAMC_logo_2019.svg%2F960px-AMC_logo_2019.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Famc.png",AMC HD
 https://sxcce.dpdns.org/live/32213.m3u8
-#EXTINF:-1 tvg-id="AMC.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/06ea2471e1a40eef.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F34%2FAMC_logo_2019.svg%2F960px-AMC_logo_2019.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Famc.png",AMC [WEST]
+#EXTINF:-1 tvg-id="AMC+.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/06ea2471e1a40eef.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F34%2FAMC_logo_2019.svg%2F960px-AMC_logo_2019.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Famc.png",AMC [WEST]
 https://sxcce.dpdns.org/live/935277.m3u8
 #EXTINF:-1 tvg-id="BET.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/d82474ed2ef755be.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fbd%2FBET-2021Logo.svg%2F960px-BET-2021Logo.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fbet1.png",BET (EAST)
 https://sxcce.dpdns.org/live/32084.m3u8
@@ -2809,9 +2809,9 @@ https://sxcce.dpdns.org/live/1401992.m3u8
 https://sxcce.dpdns.org/live/1401993.m3u8
 #EXTINF:-1 tvg-id="Movies!.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/9c4fe4dab1e1e559.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb5%2FMovies%2521_logo.svg%2F960px-Movies%2521_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fflg.png",MOVIES HD
 https://sxcce.dpdns.org/live/18908.m3u8
-#EXTINF:-1 tvg-id="HBO.East.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/98718149914592c7.png?u=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd2%2FHBO_Canada_Logo.png%2F960px-HBO_Canada_Logo.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fhea.png",HBO EAST HD
+#EXTINF:-1 tvg-id="HBO.West.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/98718149914592c7.png?u=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd2%2FHBO_Canada_Logo.png%2F960px-HBO_Canada_Logo.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fhea.png",HBO EAST HD
 https://sxcce.dpdns.org/live/32209.m3u8
-#EXTINF:-1 tvg-id="HBO.East.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/OjisgE1.png",HBO WEST HD
+#EXTINF:-1 tvg-id="HBO.West.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/OjisgE1.png",HBO WEST HD
 https://sxcce.dpdns.org/live/32210.m3u8
 #EXTINF:-1 tvg-id="HBO.Hits.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/b994ea5eb955d557.png?u=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff0%2FHBO_Hits_Logo.svg%2F960px-HBO_Hits_Logo.svg.png&f=https%3A%2F%2Flo1.in%2FMALAY%2Fhbohit.png",HBO HITS [EAST]
 https://sxcce.dpdns.org/live/32208.m3u8
