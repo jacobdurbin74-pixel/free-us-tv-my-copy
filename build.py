@@ -44,8 +44,8 @@ FIRST_BLOCK = 100  # 1-99 are kept for Favorites
 
 SPANISH_GROUPS = {"En Español", "Latino"}
 SPANISH = re.compile(
-    r"\b(en español|español|espanol|latino|latinus|noticias|novela|novelas|películas|peliculas|"
-    r"cine|univision|telemundo|azteca|vix|estrella|canal|deportes|clásico|acción|n\+|gratis|"
+    r"\b(en español|español|espanol|espa\w*|latino|latinus|noticias|novela|novelas|películas|peliculas|"
+    r"cine|univision|telemundo|unimas|universo|galavision|tudn|hbo latino|azteca|vix|estrella|canal|deportes|clásico|acción|n\+|gratis|"
     r"delito|caso cerrado|autopista|buen viaje|freetv|telediario|amor|cuando|vas o no vas|"
     r"venevisi\w*|caracol|sangre|ciencia|explora|familia|comercio|en alerta|estelar|concursos|"
     r"salvaje|naturaleza|novelisima|pelimex|pitufo|tarima|teleonce|misterios|asesinatos|"
@@ -455,6 +455,8 @@ def main():
     extra_progs = collections.defaultdict(list)
     matched_ids = set()
     seen_urls = {u.strip() for _, rest in keep for u in rest if u.strip() and not u.startswith("#")}
+    seen_epg_names = {norm_epg(name(line)) for line, _ in keep}
+    seen_epg_names.update({norm(name(line)) for line, _ in keep})
     try:
         epg_root = None
         for attempt in range(3):
@@ -492,7 +494,14 @@ def main():
                 stats["extra us skipped"] += 1
                 continue
             clean_name = EXTRA_US_PREFIX.sub("", n).strip()
-            matched_id = epg_by_name.get(norm_epg(clean_name))
+            if is_spanish(clean_name, EXTRA_US_GROUP):
+                stats["extra us spanish removed"] += 1
+                continue
+            epg_key = norm_epg(clean_name)
+            if epg_key in seen_epg_names or norm(clean_name) in seen_epg_names:
+                stats["extra us duplicates removed"] += 1
+                continue
+            matched_id = epg_by_name.get(epg_key)
             if not matched_id:
                 stats["extra us dropped (no guide)"] += 1
                 continue
@@ -522,9 +531,16 @@ def main():
     except Exception as e:
         print(f"Warning: failed to fetch extra US playlist/EPG: {e}")
 
+    fav_urls = {u.strip() for _, rest in favorites for u in rest if u.strip() and not u.startswith("#")}
+    non_dup_keep = [
+        (line, rest) for line, rest in keep
+        if not any(u.strip() in fav_urls for u in rest if u.strip() and not u.startswith("#"))
+    ]
+    stats["favorite duplicates removed"] = len(keep) - len(non_dup_keep)
+
     with open("playlist.m3u", "w", encoding="utf-8") as f:
         f.write(f'#EXTM3U url-tvg="{EPG_URL}"\n')
-        for line, rest in favorites + keep + extra_us:
+        for line, rest in favorites + non_dup_keep + extra_us:
             f.write(line + "\n" + "\n".join(rest) + "\n")
 
     # Yesterday's guide (from the last run). Some channels' new listings only start later
@@ -605,7 +621,7 @@ def main():
     with gzip.open("epg.xml.gz", "wb") as f:
         f.write(data)
 
-    print(f"{len(keep) + len(extra_us)} channels, {showing} showing what's on right now, "
+    print(f"{len(favorites) + len(non_dup_keep) + len(extra_us)} channels, {showing} showing what's on right now, "
           f"{len(programmes)} listings, {len(favorites)} favorites")
     print(dict(stats))
     if missing:
