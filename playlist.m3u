@@ -543,7 +543,7 @@ https://jmp2.uk/plu-643f03b9d8436e0008edf021.m3u8
 https://jmp2.uk/plu-5e54187aae660e00093561d6.m3u8
 #EXTINF:-1 channel-id="6036e6e7ac69c400072afca2" tvg-id="6036e6e7ac69c400072afca2" tvg-chno="2515" tvg-name="Hot Bench" tvg-logo="https://images.pluto.tv/channels/6036e6e7ac69c400072afca2/colorLogoPNG_1731835667408.png" group-title="Daytime + Game Shows",Hot Bench
 https://jmp2.uk/plu-6036e6e7ac69c400072afca2.m3u8
-#EXTINF:-1 channel-id="5f8a02476b72230007e62b7d" tvg-id="5f8a02476b72230007e62b7d" tvg-chno="2516" tvg-name="HSN" tvg-logo="https://images.pluto.tv/channels/5f8a02476b72230007e62b7d/colorLogoPNG_1779087603120.png" group-title="Daytime + Game Shows",HSN
+#EXTINF:-1 channel-id="USBD300005UM" tvg-id="USBD300005UM" tvg-chno="2516" tvg-name="HSN" tvg-logo="https://images.pluto.tv/channels/5f8a02476b72230007e62b7d/colorLogoPNG_1779087603120.png" group-title="Daytime + Game Shows",HSN
 https://jmp2.uk/plu-5f8a02476b72230007e62b7d.m3u8
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-6308fa9c0417b7074a4ad959" tvg-id="6a1610bebdf296985fd95603-6308fa9c0417b7074a4ad959" tvg-chno="2517" tvg-name="Impossible - Quiz Show" tvg-logo="https://provider-static.plex.tv/epg/cms/production/953d835b-1761-4106-8a1f-b8c18894009a/PLEX_IMPOSSIBLE_Logo_Light_1500X1000.png" group-title="Daytime + Game Shows",Impossible - Quiz Show
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6308fa9c0417b7074a4ad959/?X-Plex-Token=UuhQJeaAfqXCSm_1ZcQX
@@ -559,9 +559,9 @@ https://jmp2.uk/stvp-US7000229B
 https://jmp2.uk/plu-5aec96ec5126c2157123c657.m3u8
 #EXTINF:-1 channel-id="6036e7c385749f00075dbd3b" tvg-id="6036e7c385749f00075dbd3b" tvg-chno="2523" tvg-name="Pluto TV Game Shows" tvg-logo="https://images.pluto.tv/channels/6036e7c385749f00075dbd3b/colorLogoPNG.png" group-title="Daytime + Game Shows",Pluto TV Game Shows
 https://jmp2.uk/plu-6036e7c385749f00075dbd3b.m3u8
-#EXTINF:-1 channel-id="5bdcdf1e851dd5632e2c11d1" tvg-id="5bdcdf1e851dd5632e2c11d1" tvg-chno="2524" tvg-name="QVC" tvg-logo="https://images.pluto.tv/channels/5bdcdf1e851dd5632e2c11d1/colorLogoPNG.png" group-title="Daytime + Game Shows",QVC
+#EXTINF:-1 channel-id="USBD300004KE" tvg-id="USBD300004KE" tvg-chno="2524" tvg-name="QVC" tvg-logo="https://images.pluto.tv/channels/5bdcdf1e851dd5632e2c11d1/colorLogoPNG.png" group-title="Daytime + Game Shows",QVC
 https://jmp2.uk/plu-5bdcdf1e851dd5632e2c11d1.m3u8
-#EXTINF:-1 channel-id="67817323dd7846fe546940dd" tvg-id="67817323dd7846fe546940dd" tvg-chno="2525" tvg-name="QVC2" tvg-logo="https://images.pluto.tv/channels/67817323dd7846fe546940dd/colorLogoPNG.png" group-title="Daytime + Game Shows",QVC2
+#EXTINF:-1 channel-id="9cb058af15a0fdacf5aa87b78b2e3d33" tvg-id="9cb058af15a0fdacf5aa87b78b2e3d33" tvg-chno="2525" tvg-name="QVC2" tvg-logo="https://images.pluto.tv/channels/67817323dd7846fe546940dd/colorLogoPNG.png" group-title="Daytime + Game Shows",QVC2
 https://jmp2.uk/plu-67817323dd7846fe546940dd.m3u8
 #EXTINF:-1 channel-id="US1400019FA" tvg-id="US1400019FA" tvg-chno="2526" tvg-name="Scrambled Up" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1400019FA_20260922T055745SQUARE.png" group-title="Daytime + Game Shows",Scrambled Up
 https://jmp2.uk/stvp-US1400019FA
@@ -3107,7 +3107,7 @@ https://sxcce.dpdns.org/live/31176.m3u8
 https://sxcce.dpdns.org/live/32198.m3u8
 #EXTINF:-1 tvg-id="CINEVAULT.Westerns.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/K1W137J.png",CINEVAULT WESTERNS FHD
 https://sxcce.dpdns.org/live/18744.m3u8
-#EXTINF:-1 tvg-id="AMC+.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/06ea2471e1a40eef.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F34%2FAMC_logo_2019.svg%2F960px-AMC_logo_2019.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Famc.png",AMC HD
+#EXTINF:-1 tvg-id="AMC.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/06ea2471e1a40eef.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F34%2FAMC_logo_2019.svg%2F960px-AMC_logo_2019.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Famc.png",AMC HD
 https://sxcce.dpdns.org/live/32213.m3u8
 #EXTINF:-1 tvg-id="BET.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/d82474ed2ef755be.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fbd%2FBET-2021Logo.svg%2F960px-BET-2021Logo.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fbet1.png",BET (EAST)
 https://sxcce.dpdns.org/live/32084.m3u8
@@ -3131,7 +3131,7 @@ https://sxcce.dpdns.org/live/31869.m3u8
 https://sxcce.dpdns.org/live/1401992.m3u8
 #EXTINF:-1 tvg-id="Movies!.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/9c4fe4dab1e1e559.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb5%2FMovies%2521_logo.svg%2F960px-Movies%2521_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fflg.png",MOVIES HD
 https://sxcce.dpdns.org/live/18908.m3u8
-#EXTINF:-1 tvg-id="HBO.East.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/98718149914592c7.png?u=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd2%2FHBO_Canada_Logo.png%2F960px-HBO_Canada_Logo.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fhea.png",HBO EAST HD
+#EXTINF:-1 tvg-id="HBO.West.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/98718149914592c7.png?u=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd2%2FHBO_Canada_Logo.png%2F960px-HBO_Canada_Logo.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fhea.png",HBO EAST HD
 https://sxcce.dpdns.org/live/32209.m3u8
 #EXTINF:-1 tvg-id="HBO.Hits.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/b994ea5eb955d557.png?u=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff0%2FHBO_Hits_Logo.svg%2F960px-HBO_Hits_Logo.svg.png&f=https%3A%2F%2Flo1.in%2FMALAY%2Fhbohit.png",HBO HITS [EAST]
 https://sxcce.dpdns.org/live/32208.m3u8
