@@ -1029,6 +1029,8 @@ https://jmp2.uk/stvp-USBA300023G8
 https://jmp2.uk/rok-004bc9ca41ae0ffb848a75f33b34ad4a.m3u8
 #EXTINF:-1 channel-id="USBD42000100A" tvg-id="USBD42000100A" tvg-chno="6202" tvg-name="KHOU 11" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD42000100A_20260421T144053.png" group-title="History + Science",KHOU 11
 https://jmp2.uk/stvp-USBD42000100A
+#EXTINF:-1 channel-id="USBA3400003IP" tvg-id="USBA3400003IP" tvg-chno="3717" tvg-name="Love Nature 4K" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3400003IP_20260421T142045SQUARE.png" group-title="History + Science",Love Nature 4K
+https://jmp2.uk/stvp-USBA3400003IP
 #EXTINF:-1 channel-id="US300065DB" tvg-id="US300065DB" tvg-chno="3718" tvg-name="Love Pets" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US300065DB_20250304T041514SQUARE.png" group-title="History + Science",Love Pets
 https://jmp2.uk/stvp-US300065DB
 #EXTINF:-1 channel-id="USBA3000044BJ" tvg-id="USBA3000044BJ" tvg-chno="3719" tvg-name="Lucky Dog" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3000044BJ_20261016T224545SQUARE.png" group-title="History + Science",Lucky Dog
@@ -2787,6 +2789,8 @@ https://sxcce.dpdns.org/live/5293.m3u8
 https://sxcce.dpdns.org/live/32121.m3u8
 #EXTINF:-1 tvg-id="MOTORTREND.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/f5742dd818e8eada.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F39%2FMotor_Trend_logo.svg%2F960px-Motor_Trend_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fmtr.png",MOTOR TREND FHD
 https://sxcce.dpdns.org/live/32157.m3u8
+#EXTINF:-1 tvg-id="NBA.TV.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/4e1aa6e1538fbe84.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fthumb%2Fd%2Fd2%2FNBA_TV.svg%2F960px-NBA_TV.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fnbat.png",NBA TV FHD
+https://sxcce.dpdns.org/live/32106.m3u8
 #EXTINF:-1 tvg-id="Golf.Channel.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/0c21381b9290a5c5.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ffb%2FGolf_Channel_logo_2025.svg%2F960px-Golf_Channel_logo_2025.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fglc.png",GOLF CHANNEL HD
 https://sxcce.dpdns.org/live/32108.m3u8
 #EXTINF:-1 tvg-id="Yes.Network.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/d1e59a6f06ecf698.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fbe%2FYES_Network_logo.svg%2F960px-YES_Network_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Ffsnt.png",YES NETWORK HD
@@ -2923,8 +2927,6 @@ https://sxcce.dpdns.org/live/935290.m3u8
 https://sxcce.dpdns.org/live/31905.m3u8
 #EXTINF:-1 tvg-id="CHARGE!.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/d0a06f8cb1752bfb.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F0%2F09%2FCharge%2521_network_logo.png%2F960px-Charge%2521_network_logo.png&f=https%3A%2F%2Flo1.in%2Fus%2Fflg.png",CHARGE! HD
 https://sxcce.dpdns.org/live/1444589.m3u8
-#EXTINF:-1 tvg-id="BYU-TV.us2" group-title="Cable TV" tvg-logo="https://i.imgur.com/mruGyuu.png",BYU TV HD
-https://sxcce.dpdns.org/live/1523907.m3u8
 #EXTINF:-1 tvg-id="Animal.Planet.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/ce953576baf7997a.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F20%2F2018_Animal_Planet_logo.svg%2F960px-2018_Animal_Planet_logo.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Fanpp.png",ANIMAL PLANET HD
 https://sxcce.dpdns.org/live/31870.m3u8
 #EXTINF:-1 tvg-id="ASPiRE.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/7857d7ecd70f9232.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F88%2FAspire_tv.png%2F960px-Aspire_tv.png&f=https%3A%2F%2Flo1.in%2Fus%2Faprr.png",ASPIRE FHD
@@ -2947,7 +2949,7 @@ https://sxcce.dpdns.org/live/31872.m3u8
 https://sxcce.dpdns.org/live/31176.m3u8
 #EXTINF:-1 tvg-id="Cinemax.HD.us2" group-title="Cable TV" tvg-logo="https://lo1.in/us/cime.png",CINEMAX EAST FHD
 https://sxcce.dpdns.org/live/32198.m3u8
-#EXTINF:-1 tvg-id="AMC+.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/06ea2471e1a40eef.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F34%2FAMC_logo_2019.svg%2F960px-AMC_logo_2019.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Famc.png",AMC HD
+#EXTINF:-1 tvg-id="AMC.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/06ea2471e1a40eef.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F34%2FAMC_logo_2019.svg%2F960px-AMC_logo_2019.svg.png&f=https%3A%2F%2Flo1.in%2Fus%2Famc.png",AMC HD
 https://sxcce.dpdns.org/live/32213.m3u8
 #EXTINF:-1 tvg-id="BET.HD.us2" group-title="Cable TV" tvg-logo="https://sxcce.dpdns.org/logo/d82474ed2ef755be.png?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fbd%2FBET-2021Logo.svg%2F960px-BET-2021Logo.svg.png&f=https%3A%2F%2Flo1.in%2Fusa%2Fbet1.png",BET (EAST)
 https://sxcce.dpdns.org/live/32084.m3u8
